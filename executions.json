@@ -3343,12 +3343,12 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-226268_pre_20261130-210624",
     "start_time": "2026-11-30T21:06:24.428413",
-    "status": "running",
-    "end_time": "2026-11-26T20:31:14.055000",
+    "status": "failed",
+    "end_time": "2026-11-30T21:50:05.559105",
     "return_code": 1,
     "reason": "Command exited with return code 1",
     "terminal_log": "data/terminal_output_RHEL-226268_pre.log",
-    "duration_seconds": 2025
+    "duration_seconds": 2621
   },
   "RHEL-226267:pre": {
     "jira_id": "RHEL-226267",
