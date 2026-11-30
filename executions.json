@@ -4034,12 +4034,11 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-312753_pre_20261130-190857",
     "start_time": "2026-11-30T19:08:57.112977",
-    "status": "running",
-    "end_time": "2026-11-26T16:23:03.736638",
-    "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "status": "success",
+    "end_time": "2026-11-30T20:31:23.024678",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-312753_pre.log",
-    "duration_seconds": 1602
+    "duration_seconds": 4946
   },
   "RHEL-227173:pre": {
     "jira_id": "RHEL-227173",
