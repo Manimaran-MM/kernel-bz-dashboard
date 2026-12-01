@@ -4014,12 +4014,12 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-295152_pre_20261201-050928",
     "start_time": "2026-12-01T05:09:28.591124",
-    "status": "running",
-    "end_time": "2026-11-27T13:52:40.550810",
+    "status": "failed",
+    "end_time": "2026-12-01T05:41:07.756071",
     "return_code": 1,
     "reason": "Command exited with return code 1",
     "terminal_log": "data/terminal_output_RHEL-295152_pre.log",
-    "duration_seconds": 12022
+    "duration_seconds": 1899
   },
   "RHEL-312753:pre": {
     "jira_id": "RHEL-312753",
