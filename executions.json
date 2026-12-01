@@ -4281,12 +4281,12 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-264070_pre_20261201-174503",
     "start_time": "2026-12-01T17:45:03.789373",
-    "status": "running",
-    "end_time": "2026-11-28T07:02:39.447397",
+    "status": "failed",
+    "end_time": "2026-12-01T19:43:50.800191",
     "return_code": 1,
     "reason": "Command exited with return code 1",
     "terminal_log": "data/terminal_output_RHEL-264070_pre.log",
-    "duration_seconds": 289
+    "duration_seconds": 7127
   },
   "RHEL-292783:post": {
     "jira_id": "RHEL-292783",
