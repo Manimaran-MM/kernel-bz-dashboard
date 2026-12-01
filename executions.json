@@ -4224,12 +4224,11 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-264097_pre_20261201-120132",
     "start_time": "2026-12-01T12:01:32.912108",
-    "status": "running",
-    "end_time": "2026-11-28T02:50:40.879017",
-    "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "status": "success",
+    "end_time": "2026-12-01T13:54:14.426414",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-264097_pre.log",
-    "duration_seconds": 3611
+    "duration_seconds": 6762
   },
   "RHEL-264075:post": {
     "jira_id": "RHEL-264075",
