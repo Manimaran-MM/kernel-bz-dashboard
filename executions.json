@@ -4457,12 +4457,12 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-271432_pre_20261202-000028",
     "start_time": "2026-12-02T00:00:28.566752",
-    "status": "running",
-    "end_time": "2026-11-28T14:32:40.591835",
+    "status": "failed",
+    "end_time": "2026-12-02T00:26:57.817801",
     "return_code": 1,
     "reason": "Command exited with return code 1",
     "terminal_log": "data/terminal_output_RHEL-271432_pre.log",
-    "duration_seconds": 1754
+    "duration_seconds": 1589
   },
   "RHEL-315354:pre": {
     "jira_id": "RHEL-315354",
