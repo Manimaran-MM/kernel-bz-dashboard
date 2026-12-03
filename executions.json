@@ -4492,5 +4492,20 @@
     "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-315354_pre.log",
     "duration_seconds": 5366
+  },
+  "RHEL-321268:N/A": {
+    "jira_id": "RHEL-321268",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-321268' --log-dir /app/data/logs/kernel-logs/RHEL-321268_n-a --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.2' --platform 'rhel-10' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --inventory 'conf/inventory/ocpvirt-rhel-10-latest.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/3147819542/publish_x86_64/18604724172/artifacts/repo/6.12.0-211.79.1.3616_3147819091.el10_2iv.x86_64/' --build 'z0' --skip-sos-report --store",
+    "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel102-iso-custom",
+    "rhosd_kernel": "datasource://ceph-jenkins--runtime-int/rhel102-iso-custom",
+    "jira_kernel": "6.12.0-211.79.1.3616_3147819091.el10_2iv.x86_64",
+    "fix_version": "rhel-10.2.z",
+    "inventory": "conf/inventory/ocpvirt-rhel-10-latest.yaml",
+    "platform": "rhel-10",
+    "rhbuild": "9.2",
+    "verification_type": "N/A",
+    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-321268_n-a_20261203-112818",
+    "start_time": "2026-12-03T11:28:18.191617",
+    "status": "running"
   }
 }
