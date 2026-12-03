@@ -2598,12 +2598,12 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-237903_pre_20261203-073714",
     "start_time": "2026-12-03T07:37:14.723683",
-    "status": "running",
-    "end_time": "2026-11-14T19:46:24.161646",
+    "status": "failed",
+    "end_time": "2026-12-03T08:49:52.012205",
     "return_code": 1,
-    "reason": "Baseline not met: no_compose_kernel",
+    "reason": "Command exited with return code 1",
     "terminal_log": "data/terminal_output_RHEL-237903_pre.log",
-    "duration_seconds": 1924,
+    "duration_seconds": 4357,
     "baseline_datasource": "datasource://rhel8"
   },
   "RHEL-270689:pre": {
