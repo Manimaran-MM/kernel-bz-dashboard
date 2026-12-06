@@ -2642,12 +2642,11 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-237475_pre_20261205-234254",
     "start_time": "2026-12-05T23:42:54.543753",
-    "status": "running",
-    "end_time": "2026-12-05T12:36:23.852165",
-    "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "status": "success",
+    "end_time": "2026-12-06T00:59:48.444548",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-237475_pre.log",
-    "duration_seconds": 1739,
+    "duration_seconds": 4614,
     "baseline_datasource": "datasource://rhel8"
   },
   "RHEL-237153:pre": {
