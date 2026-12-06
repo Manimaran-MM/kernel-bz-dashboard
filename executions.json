@@ -4449,12 +4449,12 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-271434_pre_20261206-180428",
     "start_time": "2026-12-06T18:04:28.484107",
-    "status": "running",
-    "end_time": "2026-12-01T23:59:24.102044",
+    "status": "failed",
+    "end_time": "2026-12-06T18:36:17.200902",
     "return_code": 1,
     "reason": "Command exited with return code 1",
     "terminal_log": "data/terminal_output_RHEL-271434_pre.log",
-    "duration_seconds": 4618
+    "duration_seconds": 1909
   },
   "RHEL-271432:pre": {
     "jira_id": "RHEL-271432",
