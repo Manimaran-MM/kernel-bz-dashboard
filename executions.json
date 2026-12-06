@@ -2519,12 +2519,11 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-292778_pre_20261206-050023",
     "start_time": "2026-12-06T05:00:23.089972",
-    "status": "running",
-    "end_time": "2026-12-05T22:29:05.796747",
-    "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "status": "success",
+    "end_time": "2026-12-06T06:13:31.355113",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-292778_pre.log",
-    "duration_seconds": 4445,
+    "duration_seconds": 4388,
     "baseline_datasource": "datasource://rhel8"
   },
   "RHEL-292771:pre": {
