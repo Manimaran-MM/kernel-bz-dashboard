@@ -4552,5 +4552,20 @@
     "reason": "Command exited with return code 1",
     "terminal_log": "data/terminal_output_RHEL-271423_pre.log",
     "duration_seconds": 1869
+  },
+  "RHEL-271424:pre": {
+    "jira_id": "RHEL-271424",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-271424' --log-dir /app/data/logs/kernel-logs/RHEL-271424_pre --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2887255668/publish_x86_64/16764609913/artifacts/repo/5.14.0-687.52.1.7907_2887255588.el9_8.x86_64/' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.8.yaml'",
+    "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel98-iso-custom",
+    "rhosd_kernel": "datasource://ceph-jenkins--runtime-int/rhel98-iso-custom",
+    "jira_kernel": "5.14.0-687.52.1.7907_2887255588.el9_8.x86_64",
+    "fix_version": "rhel-9.8.z",
+    "inventory": "conf/inventory/ocpvirt-rhel-9.8.yaml",
+    "platform": "rhel-9",
+    "rhbuild": "9.1",
+    "verification_type": "pre",
+    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-271424_pre_20261206-165650",
+    "start_time": "2026-12-06T16:56:50.688874",
+    "status": "running"
   }
 }
