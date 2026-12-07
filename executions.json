@@ -3344,7 +3344,7 @@
   },
   "RHEL-226268:pre": {
     "jira_id": "RHEL-226268",
-    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-226268' --log-dir /app/data/logs/kernel-logs/RHEL-226268_pre --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2800812624/publish_x86_64/16177687875/artifacts/repo/5.14.0-687.42.1.6765_2800812442.el9_8.x86_64/' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.8.yaml'",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-226268' --log-dir './data/logs/kernel-logs/RHEL-226268_pre' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2800812624/publish_x86_64/16177687875/artifacts/repo/5.14.0-687.42.1.6765_2800812442.el9_8.x86_64/' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.8.yaml'",
     "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel98-iso-custom",
     "rhosd_kernel": "datasource://ceph-jenkins--runtime-int/rhel98-iso-custom",
     "jira_kernel": "5.14.0-687.42.1.6765_2800812442.el9_8.x86_64",
@@ -3354,13 +3354,14 @@
     "rhbuild": "9.1",
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-226268_pre_20261206-151459",
-    "start_time": "2026-12-06T15:14:59.414412",
-    "status": "failed",
+    "start_time": "2026-12-07T06:12:44.643788",
+    "status": "skipped",
     "end_time": "2026-12-06T15:47:57.565785",
     "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "reason": "Skipped test: pre CKI yum repo preflight failed \u2014 repomd.xml: missing primary/filelists metadata entries",
     "terminal_log": "data/terminal_output_RHEL-226268_pre.log",
-    "duration_seconds": 1978
+    "duration_seconds": 1978,
+    "repo_url": "https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2800812624/publish_x86_64/16177687875/artifacts/repo/5.14.0-687.42.1.6765_2800812442.el9_8.x86_64/"
   },
   "RHEL-226267:pre": {
     "jira_id": "RHEL-226267",
@@ -3689,7 +3690,7 @@
   },
   "RHEL-270692:pre": {
     "jira_id": "RHEL-270692",
-    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-270692' --log-dir /app/data/logs/kernel-logs/RHEL-270692_pre --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.2' --platform 'rhel-10' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --inventory 'conf/inventory/ocpvirt-rhel-10-latest.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://s3.amazonaws.com/arr-cki-prod-trusted-artifacts/trusted-artifacts/2881921369/publish_x86_64/16732004247/artifacts/repo/6.12.0-270.3556_2881921000.el10.x86_64/' --build 'z0' --skip-sos-report --store",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-270692' --log-dir './data/logs/kernel-logs/RHEL-270692_pre' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.2' --platform 'rhel-10' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --inventory 'conf/inventory/ocpvirt-rhel-10-latest.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://s3.amazonaws.com/arr-cki-prod-trusted-artifacts/trusted-artifacts/2881921369/publish_x86_64/16732004247/artifacts/repo/6.12.0-270.3556_2881921000.el10.x86_64/' --build 'z0' --skip-sos-report --store",
     "baseline_image": "datasource://rhel10",
     "rhosd_kernel": "datasource://rhel10",
     "jira_kernel": "6.12.0-270.3556_2881921000.el10.x86_64",
@@ -3699,13 +3700,14 @@
     "rhbuild": "9.2",
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-270692_pre_20261206-173152",
-    "start_time": "2026-12-06T17:31:52.649786",
-    "status": "failed",
+    "start_time": "2026-12-07T06:18:21.719911",
+    "status": "skipped",
     "end_time": "2026-12-06T18:03:24.258982",
     "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "reason": "Skipped test: pre CKI yum repo preflight failed \u2014 repomd.xml: missing primary/filelists metadata entries",
     "terminal_log": "data/terminal_output_RHEL-270692_pre.log",
-    "duration_seconds": 1892
+    "duration_seconds": 1892,
+    "repo_url": "https://s3.amazonaws.com/arr-cki-prod-trusted-artifacts/trusted-artifacts/2881921369/publish_x86_64/16732004247/artifacts/repo/6.12.0-270.3556_2881921000.el10.x86_64/"
   },
   "RHEL-270691:pre": {
     "jira_id": "RHEL-270691",
@@ -3766,7 +3768,7 @@
   },
   "RHEL-236749:pre": {
     "jira_id": "RHEL-236749",
-    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-236749' --log-dir /app/data/logs/kernel-logs/RHEL-236749_pre --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.2' --platform 'rhel-10' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --inventory 'conf/inventory/ocpvirt-rhel-10-latest.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2750762928/publish_x86_64/15833289321/artifacts/repo/6.12.0-211.46.1.1694_2750762240.el10_2.x86_64/' --build 'z0' --skip-sos-report --store",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-236749' --log-dir './data/logs/kernel-logs/RHEL-236749_pre' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.2' --platform 'rhel-10' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --inventory 'conf/inventory/ocpvirt-rhel-10-latest.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2750762928/publish_x86_64/15833289321/artifacts/repo/6.12.0-211.46.1.1694_2750762240.el10_2.x86_64/' --build 'z0' --skip-sos-report --store",
     "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel102-iso-custom",
     "rhosd_kernel": "datasource://ceph-jenkins--runtime-int/rhel102-iso-custom",
     "jira_kernel": "6.12.0-211.46.1.1694_2750762240.el10_2.x86_64",
@@ -3776,13 +3778,14 @@
     "rhbuild": "9.2",
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-236749_pre_20261206-191046",
-    "start_time": "2026-12-06T19:10:46.658244",
-    "status": "failed",
+    "start_time": "2026-12-07T06:21:22.278366",
+    "status": "skipped",
     "end_time": "2026-12-06T19:40:00.783705",
     "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "reason": "Skipped test: pre CKI yum repo preflight failed \u2014 repomd.xml: missing primary/filelists metadata entries",
     "terminal_log": "data/terminal_output_RHEL-236749_pre.log",
-    "duration_seconds": 1754
+    "duration_seconds": 1754,
+    "repo_url": "https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2750762928/publish_x86_64/15833289321/artifacts/repo/6.12.0-211.46.1.1694_2750762240.el10_2.x86_64/"
   },
   "RHEL-236748:pre": {
     "jira_id": "RHEL-236748",
@@ -3805,7 +3808,7 @@
   },
   "RHEL-236746:pre": {
     "jira_id": "RHEL-236746",
-    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-236746' --log-dir /app/data/logs/kernel-logs/RHEL-236746_pre --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2750729271/publish_x86_64/15833011413/artifacts/repo/5.14.0-687.38.1.6922_2750728787.el9_8.x86_64/' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.8.yaml'",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-236746' --log-dir './data/logs/kernel-logs/RHEL-236746_pre' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2750729271/publish_x86_64/15833011413/artifacts/repo/5.14.0-687.38.1.6922_2750728787.el9_8.x86_64/' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.8.yaml'",
     "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel98-iso-custom",
     "rhosd_kernel": "datasource://ceph-jenkins--runtime-int/rhel98-iso-custom",
     "jira_kernel": "5.14.0-687.38.1.6922_2750728787.el9_8.x86_64",
@@ -3815,13 +3818,14 @@
     "rhbuild": "9.1",
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-236746_pre_20261206-154902",
-    "start_time": "2026-12-06T15:49:02.426325",
-    "status": "failed",
+    "start_time": "2026-12-07T06:15:45.054023",
+    "status": "skipped",
     "end_time": "2026-12-06T16:23:17.426091",
     "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "reason": "Skipped test: pre CKI yum repo preflight failed \u2014 repomd.xml: missing primary/filelists metadata entries",
     "terminal_log": "data/terminal_output_RHEL-236746_pre.log",
-    "duration_seconds": 2055
+    "duration_seconds": 2055,
+    "repo_url": "https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2750729271/publish_x86_64/15833011413/artifacts/repo/5.14.0-687.38.1.6922_2750728787.el9_8.x86_64/"
   },
   "RHEL-299772:post": {
     "jira_id": "RHEL-299772",
@@ -4438,7 +4442,7 @@
   },
   "RHEL-271434:pre": {
     "jira_id": "RHEL-271434",
-    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-271434' --log-dir /app/data/logs/kernel-logs/RHEL-271434_pre --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.2' --platform 'rhel-10' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --inventory 'conf/inventory/ocpvirt-rhel-10-latest.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://s3.amazonaws.com/arr-cki-prod-trusted-artifacts/trusted-artifacts/2887258204/publish_x86_64/16764624871/artifacts/repo/6.12.0-271.3577_2887258017.el10.x86_64/' --build 'z0' --skip-sos-report --store",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-271434' --log-dir './data/logs/kernel-logs/RHEL-271434_pre' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.2' --platform 'rhel-10' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --inventory 'conf/inventory/ocpvirt-rhel-10-latest.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://s3.amazonaws.com/arr-cki-prod-trusted-artifacts/trusted-artifacts/2887258204/publish_x86_64/16764624871/artifacts/repo/6.12.0-271.3577_2887258017.el10.x86_64/' --build 'z0' --skip-sos-report --store",
     "baseline_image": "datasource://rhel10",
     "rhosd_kernel": "datasource://rhel10",
     "jira_kernel": "6.12.0-271.3577_2887258017.el10.x86_64",
@@ -4448,13 +4452,14 @@
     "rhbuild": "9.2",
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-271434_pre_20261206-180428",
-    "start_time": "2026-12-06T18:04:28.484107",
-    "status": "failed",
+    "start_time": "2026-12-07T06:18:21.850538",
+    "status": "skipped",
     "end_time": "2026-12-06T18:36:17.200902",
     "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "reason": "Skipped test: pre CKI yum repo preflight failed \u2014 repomd.xml: missing primary/filelists metadata entries",
     "terminal_log": "data/terminal_output_RHEL-271434_pre.log",
-    "duration_seconds": 1909
+    "duration_seconds": 1909,
+    "repo_url": "https://s3.amazonaws.com/arr-cki-prod-trusted-artifacts/trusted-artifacts/2887258204/publish_x86_64/16764624871/artifacts/repo/6.12.0-271.3577_2887258017.el10.x86_64/"
   },
   "RHEL-271432:pre": {
     "jira_id": "RHEL-271432",
@@ -4535,7 +4540,7 @@
   },
   "RHEL-271423:pre": {
     "jira_id": "RHEL-271423",
-    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-271423' --log-dir /app/data/logs/kernel-logs/RHEL-271423_pre --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2887253135/publish_x86_64/16764593423/artifacts/repo/5.14.0-741.11.1.7905_2887253047.el9_9.x86_64/' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.9.yaml'",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-271423' --log-dir './data/logs/kernel-logs/RHEL-271423_pre' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2887253135/publish_x86_64/16764593423/artifacts/repo/5.14.0-741.11.1.7905_2887253047.el9_9.x86_64/' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.9.yaml'",
     "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel99-iso-custom",
     "rhosd_kernel": "datasource://ceph-jenkins--runtime-int/rhel99-iso-custom",
     "jira_kernel": "5.14.0-741.11.1.7905_2887253047.el9_9.x86_64",
@@ -4545,17 +4550,18 @@
     "rhbuild": "9.1",
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-271423_pre_20261206-162421",
-    "start_time": "2026-12-06T16:24:21.789344",
-    "status": "failed",
+    "start_time": "2026-12-07T06:17:21.371062",
+    "status": "skipped",
     "end_time": "2026-12-06T16:55:30.656881",
     "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "reason": "Skipped test: pre CKI yum repo preflight failed \u2014 repomd.xml: missing primary/filelists metadata entries",
     "terminal_log": "data/terminal_output_RHEL-271423_pre.log",
-    "duration_seconds": 1869
+    "duration_seconds": 1869,
+    "repo_url": "https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2887253135/publish_x86_64/16764593423/artifacts/repo/5.14.0-741.11.1.7905_2887253047.el9_9.x86_64/"
   },
   "RHEL-271424:pre": {
     "jira_id": "RHEL-271424",
-    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-271424' --log-dir /app/data/logs/kernel-logs/RHEL-271424_pre --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2887255668/publish_x86_64/16764609913/artifacts/repo/5.14.0-687.52.1.7907_2887255588.el9_8.x86_64/' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.8.yaml'",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-271424' --log-dir './data/logs/kernel-logs/RHEL-271424_pre' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2887255668/publish_x86_64/16764609913/artifacts/repo/5.14.0-687.52.1.7907_2887255588.el9_8.x86_64/' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.8.yaml'",
     "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel98-iso-custom",
     "rhosd_kernel": "datasource://ceph-jenkins--runtime-int/rhel98-iso-custom",
     "jira_kernel": "5.14.0-687.52.1.7907_2887255588.el9_8.x86_64",
@@ -4565,17 +4571,18 @@
     "rhbuild": "9.1",
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-271424_pre_20261206-165650",
-    "start_time": "2026-12-06T16:56:50.688874",
-    "status": "failed",
+    "start_time": "2026-12-07T06:18:21.621599",
+    "status": "skipped",
     "end_time": "2026-12-06T17:30:39.655224",
     "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "reason": "Skipped test: pre CKI yum repo preflight failed \u2014 repomd.xml: missing primary/filelists metadata entries",
     "terminal_log": "data/terminal_output_RHEL-271424_pre.log",
-    "duration_seconds": 2029
+    "duration_seconds": 2029,
+    "repo_url": "https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2887255668/publish_x86_64/16764609913/artifacts/repo/5.14.0-687.52.1.7907_2887255588.el9_8.x86_64/"
   },
   "RHEL-271426:pre": {
     "jira_id": "RHEL-271426",
-    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-271426' --log-dir /app/data/logs/kernel-logs/RHEL-271426_pre --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://s3.amazonaws.com/arr-cki-prod-trusted-artifacts/trusted-artifacts/2887252617/publish_x86_64/16764589647/artifacts/repo/5.14.0-752.8857_2887252514.el9.x86_64/' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.0.yaml'",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-271426' --log-dir './data/logs/kernel-logs/RHEL-271426_pre' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://s3.amazonaws.com/arr-cki-prod-trusted-artifacts/trusted-artifacts/2887252617/publish_x86_64/16764589647/artifacts/repo/5.14.0-752.8857_2887252514.el9.x86_64/' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.0.yaml'",
     "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel90-iso-custom",
     "rhosd_kernel": "datasource://ceph-jenkins--runtime-int/rhel90-iso-custom",
     "jira_kernel": "5.14.0-752.8857_2887252514.el9.x86_64",
@@ -4585,12 +4592,13 @@
     "rhbuild": "9.1",
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-271426_pre_20261206-183721",
-    "start_time": "2026-12-06T18:37:21.606044",
-    "status": "failed",
+    "start_time": "2026-12-07T06:19:22.005607",
+    "status": "skipped",
     "end_time": "2026-12-06T19:09:37.256438",
     "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "reason": "Skipped test: pre CKI yum repo preflight failed \u2014 repomd.xml: missing primary/filelists metadata entries",
     "terminal_log": "data/terminal_output_RHEL-271426_pre.log",
-    "duration_seconds": 1936
+    "duration_seconds": 1936,
+    "repo_url": "https://s3.amazonaws.com/arr-cki-prod-trusted-artifacts/trusted-artifacts/2887252617/publish_x86_64/16764589647/artifacts/repo/5.14.0-752.8857_2887252514.el9.x86_64/"
   }
 }
