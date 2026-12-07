@@ -2922,12 +2922,11 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-300009_pre_20261207-133810",
     "start_time": "2026-12-07T13:38:10.627896",
-    "status": "running",
-    "end_time": "2026-11-30T17:39:13.745898",
-    "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "status": "success",
+    "end_time": "2026-12-07T14:47:27.452148",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-300009_pre.log",
-    "duration_seconds": 1786,
+    "duration_seconds": 4157,
     "baseline_datasource": "datasource://rhel8"
   },
   "RHEL-174764:pre": {
