@@ -3094,7 +3094,7 @@
   },
   "RHEL-242358:pre": {
     "jira_id": "RHEL-242358",
-    "status": "running",
+    "status": "failed",
     "reason": "Command exited with return code 1",
     "inventory": "conf/inventory/ocpvirt-rhel-9.4.yaml",
     "platform": "rhel-9",
@@ -3108,10 +3108,10 @@
     "rhosd_kernel": "datasource://rhel810",
     "rhbuild": "7.1",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-242358_pre_20261207-125606",
-    "end_time": "2026-11-30T23:04:08.097352",
+    "end_time": "2026-12-07T13:37:06.296628",
     "return_code": 1,
     "terminal_log": "data/terminal_output_RHEL-242358_pre.log",
-    "duration_seconds": 1360
+    "duration_seconds": 2460
   },
   "RHEL-236740:pre": {
     "jira_id": "RHEL-236740",
