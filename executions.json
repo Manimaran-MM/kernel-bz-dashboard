@@ -4035,12 +4035,11 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-295152_pre_20261208-094354",
     "start_time": "2026-12-08T09:43:54.038615",
-    "status": "running",
-    "end_time": "2026-12-01T05:41:07.756071",
-    "return_code": 1,
-    "reason": "Skipped test: pre CKI yum repo preflight failed \u2014 repodata/filelists: HTTP 403 (https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/3038257111/publish_x86_64/17819943266/artifacts/repo/5.14.0-741.20.1.8757_3038256853.el9_9.x86_64/repodata/c16946b1764e4fb26d2a0e7b923bfbf73822760094acffd488687ef4c3246b60-filelists.xml.gz)",
+    "status": "success",
+    "end_time": "2026-12-08T11:24:13.072749",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-295152_pre.log",
-    "duration_seconds": 1899,
+    "duration_seconds": 6019,
     "repo_url": "https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/3038257111/publish_x86_64/17819943266/artifacts/repo/5.14.0-741.20.1.8757_3038256853.el9_9.x86_64/"
   },
   "RHEL-312753:pre": {
