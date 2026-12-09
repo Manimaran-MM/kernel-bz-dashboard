@@ -4416,12 +4416,11 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-294201_pre_20261209-015902",
     "start_time": "2026-12-09T01:59:02.782008",
-    "status": "running",
-    "end_time": "2026-12-01T22:15:46.712899",
-    "return_code": 1,
-    "reason": "Skipped test: pre CKI yum repo preflight failed \u2014 repodata/primary: HTTP 403 (https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/3094262861/publish_x86_64/18222612043/artifacts/repo/5.14.0-741.25.1.9000_3094262553.el9_9.x86_64/repodata/4f9fe0d1a84fc708e419e2f5a8217b2823db285ec56ce2a881b94bc2eba88dd8-primary.xml.gz)",
+    "status": "success",
+    "end_time": "2026-12-09T03:52:16.502689",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-294201_pre.log",
-    "duration_seconds": 692,
+    "duration_seconds": 6794,
     "repo_url": "https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/3094262861/publish_x86_64/18222612043/artifacts/repo/5.14.0-741.25.1.9000_3094262553.el9_9.x86_64/"
   },
   "RHEL-294196:pre": {
