@@ -4747,8 +4747,8 @@
   },
   "RHEL-227181:pre": {
     "jira_id": "RHEL-227181",
-    "status": "running",
-    "reason": "Baseline not met: no_datasource_mapping; expected baseline URL for validation: https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.8/compose/BaseOS/x86_64/images/rhel-guest-image-9.8-20260408.3.x86_64.qcow2 (kernel 5.14.0-687.5.1.el9_8)",
+    "status": "failed",
+    "reason": "Command exited with return code 1",
     "platform": "rhel-9",
     "jira_kernel": "5.14.0-687.69.1.9004_3094849057.el9_8.x86_64",
     "fix_version": "rhel-9.8.z",
@@ -4761,7 +4761,11 @@
     "rhosd_kernel": "datasource://ceph-jenkins--runtime-int/rhel98-iso-custom",
     "inventory": "conf/inventory/ocpvirt-rhel-9.8.yaml",
     "rhbuild": "9.1",
-    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-227181_pre_20261210-214357"
+    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-227181_pre_20261210-214357",
+    "end_time": "2026-12-10T22:41:14.381686",
+    "return_code": 1,
+    "terminal_log": "data/terminal_output_RHEL-227181_pre.log",
+    "duration_seconds": 3437
   },
   "RHEL-279097:post": {
     "jira_id": "RHEL-279097",
