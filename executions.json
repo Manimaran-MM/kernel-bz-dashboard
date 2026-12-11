@@ -5299,12 +5299,11 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-312392_pre_20261211-015832",
     "start_time": "2026-12-11T01:58:32.394464",
-    "status": "running",
-    "end_time": "2026-12-10T02:39:37.502268",
-    "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "status": "success",
+    "end_time": "2026-12-11T03:30:06.941760",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-312392_pre.log",
-    "duration_seconds": 397
+    "duration_seconds": 5495
   },
   "RHEL-294206:pre": {
     "jira_id": "RHEL-294206",
