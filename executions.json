@@ -4705,7 +4705,7 @@
   },
   "RHEL-309426:pre": {
     "jira_id": "RHEL-309426",
-    "status": "skipped",
+    "status": "running",
     "reason": "Baseline not met: no_datasource_mapping; expected baseline URL for validation: https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.8/compose/BaseOS/x86_64/images/rhel-guest-image-9.8-20260408.3.x86_64.qcow2 (kernel 5.14.0-687.5.1.el9_8)",
     "platform": "rhel-9",
     "jira_kernel": "5.14.0-687.69.1.9005_3095155194.el9_8.x86_64",
@@ -4713,7 +4713,13 @@
     "verification_type": "pre",
     "expected_baseline_url": "https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.8/compose/BaseOS/x86_64/images/rhel-guest-image-9.8-20260408.3.x86_64.qcow2",
     "expected_baseline_kernel": "5.14.0-687.5.1.el9_8",
-    "start_time": "2026-12-08T16:46:24.140684"
+    "start_time": "2026-12-11T05:48:44.467821",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-309426' --log-dir /app/data/logs/kernel-logs/RHEL-309426_pre --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/3095155627/publish_x86_64/18229671897/artifacts/repo/5.14.0-687.69.1.9005_3095155194.el9_8.x86_64/' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.8.yaml'",
+    "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel98-iso-custom",
+    "rhosd_kernel": "datasource://ceph-jenkins--runtime-int/rhel98-iso-custom",
+    "inventory": "conf/inventory/ocpvirt-rhel-9.8.yaml",
+    "rhbuild": "9.1",
+    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-309426_pre_20261211-054844"
   },
   "RHEL-237889:pre": {
     "jira_id": "RHEL-237889",
