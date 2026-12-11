@@ -309,7 +309,7 @@
     "rhbuild": "5.3",
     "verification_type": "pre",
     "log_dir": "/ceph/ceph-qe-logs/manim/logs/kernel-logs/RHEL-142088_pre",
-    "start_time": "2026-12-10T11:58:56.787034",
+    "start_time": "2026-12-11T11:44:04.902653",
     "status": "excluded",
     "end_time": "2026-06-04T18:29:11.724770",
     "return_code": 1,
@@ -506,7 +506,7 @@
     "rhbuild": "5.3",
     "verification_type": "pre",
     "log_dir": "/ceph/ceph-qe-logs/manim/logs/kernel-logs/RHEL-143869_pre",
-    "start_time": "2026-12-10T11:58:56.787026",
+    "start_time": "2026-12-11T11:44:04.902645",
     "status": "excluded",
     "end_time": "2026-06-04T20:13:16.647027",
     "return_code": 1,
@@ -2736,7 +2736,7 @@
     "jira_kernel": "5.14.0-741.1.1.7219_2811171106.el9_9.x86_64",
     "fix_version": "rhel-9.9.z",
     "verification_type": "pre",
-    "start_time": "2026-12-10T12:24:47.195411"
+    "start_time": "2026-12-11T11:44:25.230164"
   },
   "RHEL-299995:pre": {
     "jira_id": "RHEL-299995",
@@ -3623,9 +3623,9 @@
     "platform": "rhel-9",
     "rhbuild": "9.1",
     "verification_type": "pre",
-    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-242355_pre_20261210-132737",
-    "start_time": "2026-12-10T13:27:37.021269",
-    "status": "failed",
+    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-242355_pre_20261211-124512",
+    "start_time": "2026-12-11T12:45:12.163337",
+    "status": "running",
     "end_time": "2026-12-10T13:55:16.252998",
     "return_code": 1,
     "reason": "Command exited with return code 1",
@@ -4732,7 +4732,7 @@
     "jira_kernel": "3.10.0-1160.171.1.el7.1247_3125599923.x86_64",
     "fix_version": "rhel-7.9.z",
     "verification_type": "pre",
-    "start_time": "2026-12-10T12:24:47.195590"
+    "start_time": "2026-12-11T11:44:25.232817"
   },
   "RHEL-237480:pre": {
     "jira_id": "RHEL-237480",
@@ -4742,7 +4742,7 @@
     "jira_kernel": "3.10.0-1160.171.1.el7.1247_3125599923.x86_64",
     "fix_version": "rhel-7.9.z",
     "verification_type": "pre",
-    "start_time": "2026-12-10T12:24:47.195688"
+    "start_time": "2026-12-11T11:44:25.233069"
   },
   "RHEL-240711:pre": {
     "jira_id": "RHEL-240711",
@@ -4752,7 +4752,7 @@
     "jira_kernel": "3.10.0-1160.171.1.el7.1247_3125599923.x86_64",
     "fix_version": "rhel-7.9.z",
     "verification_type": "pre",
-    "start_time": "2026-12-10T12:24:47.195781"
+    "start_time": "2026-12-11T11:44:25.233336"
   },
   "RHEL-227181:pre": {
     "jira_id": "RHEL-227181",
@@ -4805,7 +4805,7 @@
   "RHEL-299994:post": {
     "jira_id": "RHEL-299994",
     "status": "skipped",
-    "reason": "Skipped test: post brew RPM preflight failed \u2014 brew RPM: HTTPSConnectionPool(host='download2.engineering.redhat.com', port=443): Max retries exceeded with url: /brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1004)'))) (https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm)",
+    "reason": "Baseline not met: no_datasource_mapping; expected baseline URL for validation: https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2 (kernel 5.14.0-70.13.1.el9_0)",
     "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-299994' --log-dir './data/logs/kernel-logs/RHEL-299994_post' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_post_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.xlarge' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config post='https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.0.yaml'",
     "verification_type": "post",
     "jira_kernel": "5.14.0-762.9113_3023528767.el9.x86_64",
@@ -4814,12 +4814,14 @@
     "inventory": "conf/inventory/ocpvirt-rhel-9.0.yaml",
     "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel90-iso-custom",
     "repo_url": "https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm",
-    "start_time": "2026-12-10T12:51:23.791548"
+    "start_time": "2026-12-11T11:44:25.230425",
+    "expected_baseline_url": "https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2",
+    "expected_baseline_kernel": "5.14.0-70.13.1.el9_0"
   },
   "RHEL-300020:post": {
     "jira_id": "RHEL-300020",
     "status": "skipped",
-    "reason": "Skipped test: post brew RPM preflight failed \u2014 brew RPM: HTTPSConnectionPool(host='download2.engineering.redhat.com', port=443): Max retries exceeded with url: /brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1004)'))) (https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm)",
+    "reason": "Baseline not met: no_datasource_mapping; expected baseline URL for validation: https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2 (kernel 5.14.0-70.13.1.el9_0)",
     "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-300020' --log-dir './data/logs/kernel-logs/RHEL-300020_post' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_post_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.xlarge' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config post='https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.0.yaml'",
     "verification_type": "post",
     "jira_kernel": "5.14.0-762.9114_3023539666.el9.x86_64",
@@ -4828,12 +4830,14 @@
     "inventory": "conf/inventory/ocpvirt-rhel-9.0.yaml",
     "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel90-iso-custom",
     "repo_url": "https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm",
-    "start_time": "2026-12-10T12:51:33.918242"
+    "start_time": "2026-12-11T11:44:25.230554",
+    "expected_baseline_url": "https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2",
+    "expected_baseline_kernel": "5.14.0-70.13.1.el9_0"
   },
   "RHEL-302572:post": {
     "jira_id": "RHEL-302572",
     "status": "skipped",
-    "reason": "Skipped test: post brew RPM preflight failed \u2014 brew RPM: HTTPSConnectionPool(host='download2.engineering.redhat.com', port=443): Max retries exceeded with url: /brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1004)'))) (https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm)",
+    "reason": "Baseline not met: no_datasource_mapping; expected baseline URL for validation: https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2 (kernel 5.14.0-70.13.1.el9_0)",
     "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-302572' --log-dir './data/logs/kernel-logs/RHEL-302572_post' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_post_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.xlarge' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config post='https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.0.yaml'",
     "verification_type": "post",
     "jira_kernel": "5.14.0-762.9144_3036338738.el9.x86_64",
@@ -4842,12 +4846,14 @@
     "inventory": "conf/inventory/ocpvirt-rhel-9.0.yaml",
     "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel90-iso-custom",
     "repo_url": "https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm",
-    "start_time": "2026-12-10T12:51:44.046687"
+    "start_time": "2026-12-11T11:44:25.230663",
+    "expected_baseline_url": "https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2",
+    "expected_baseline_kernel": "5.14.0-70.13.1.el9_0"
   },
   "RHEL-302642:post": {
     "jira_id": "RHEL-302642",
     "status": "skipped",
-    "reason": "Skipped test: post brew RPM preflight failed \u2014 brew RPM: HTTPSConnectionPool(host='download2.engineering.redhat.com', port=443): Max retries exceeded with url: /brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1004)'))) (https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm)",
+    "reason": "Baseline not met: no_datasource_mapping; expected baseline URL for validation: https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2 (kernel 5.14.0-70.13.1.el9_0)",
     "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-302642' --log-dir './data/logs/kernel-logs/RHEL-302642_post' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_post_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.xlarge' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config post='https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.0.yaml'",
     "verification_type": "post",
     "jira_kernel": "5.14.0-762.9146_3036799877.el9.x86_64",
@@ -4856,12 +4862,14 @@
     "inventory": "conf/inventory/ocpvirt-rhel-9.0.yaml",
     "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel90-iso-custom",
     "repo_url": "https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm",
-    "start_time": "2026-12-10T12:51:54.168813"
+    "start_time": "2026-12-11T11:44:25.230771",
+    "expected_baseline_url": "https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2",
+    "expected_baseline_kernel": "5.14.0-70.13.1.el9_0"
   },
   "RHEL-302649:post": {
     "jira_id": "RHEL-302649",
     "status": "skipped",
-    "reason": "Skipped test: post brew RPM preflight failed \u2014 brew RPM: HTTPSConnectionPool(host='download2.engineering.redhat.com', port=443): Max retries exceeded with url: /brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1004)'))) (https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm)",
+    "reason": "Baseline not met: no_datasource_mapping; expected baseline URL for validation: https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2 (kernel 5.14.0-70.13.1.el9_0)",
     "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-302649' --log-dir './data/logs/kernel-logs/RHEL-302649_post' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_post_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.xlarge' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config post='https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.0.yaml'",
     "verification_type": "post",
     "jira_kernel": "5.14.0-762.9147_3036808208.el9.x86_64",
@@ -4870,12 +4878,14 @@
     "inventory": "conf/inventory/ocpvirt-rhel-9.0.yaml",
     "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel90-iso-custom",
     "repo_url": "https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm",
-    "start_time": "2026-12-10T12:52:04.295173"
+    "start_time": "2026-12-11T11:44:25.230873",
+    "expected_baseline_url": "https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2",
+    "expected_baseline_kernel": "5.14.0-70.13.1.el9_0"
   },
   "RHEL-302653:post": {
     "jira_id": "RHEL-302653",
     "status": "skipped",
-    "reason": "Skipped test: post brew RPM preflight failed \u2014 brew RPM: HTTPSConnectionPool(host='download2.engineering.redhat.com', port=443): Max retries exceeded with url: /brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1004)'))) (https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm)",
+    "reason": "Baseline not met: no_datasource_mapping; expected baseline URL for validation: https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2 (kernel 5.14.0-70.13.1.el9_0)",
     "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-302653' --log-dir './data/logs/kernel-logs/RHEL-302653_post' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_post_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.xlarge' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config post='https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.0.yaml'",
     "verification_type": "post",
     "jira_kernel": "5.14.0-762.9148_3036818392.el9.x86_64",
@@ -4884,12 +4894,14 @@
     "inventory": "conf/inventory/ocpvirt-rhel-9.0.yaml",
     "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel90-iso-custom",
     "repo_url": "https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm",
-    "start_time": "2026-12-10T12:52:14.423060"
+    "start_time": "2026-12-11T11:44:25.230974",
+    "expected_baseline_url": "https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2",
+    "expected_baseline_kernel": "5.14.0-70.13.1.el9_0"
   },
   "RHEL-302830:post": {
     "jira_id": "RHEL-302830",
     "status": "skipped",
-    "reason": "Skipped test: post brew RPM preflight failed \u2014 brew RPM: HTTPSConnectionPool(host='download2.engineering.redhat.com', port=443): Max retries exceeded with url: /brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1004)'))) (https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm)",
+    "reason": "Baseline not met: no_datasource_mapping; expected baseline URL for validation: https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2 (kernel 5.14.0-70.13.1.el9_0)",
     "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-302830' --log-dir './data/logs/kernel-logs/RHEL-302830_post' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_post_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.xlarge' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config post='https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.0.yaml'",
     "verification_type": "post",
     "jira_kernel": "5.14.0-762.9150_3037317423.el9.x86_64",
@@ -4898,12 +4910,14 @@
     "inventory": "conf/inventory/ocpvirt-rhel-9.0.yaml",
     "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel90-iso-custom",
     "repo_url": "https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm",
-    "start_time": "2026-12-10T12:52:24.541345"
+    "start_time": "2026-12-11T11:44:25.231075",
+    "expected_baseline_url": "https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2",
+    "expected_baseline_kernel": "5.14.0-70.13.1.el9_0"
   },
   "RHEL-264086:post": {
     "jira_id": "RHEL-264086",
     "status": "skipped",
-    "reason": "Skipped test: post brew RPM preflight failed \u2014 brew RPM: HTTPSConnectionPool(host='download2.engineering.redhat.com', port=443): Max retries exceeded with url: /brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1004)'))) (https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm)",
+    "reason": "Baseline not met: no_datasource_mapping; expected baseline URL for validation: https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2 (kernel 5.14.0-70.13.1.el9_0)",
     "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-264086' --log-dir './data/logs/kernel-logs/RHEL-264086_post' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_post_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.xlarge' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config post='https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.0.yaml'",
     "verification_type": "post",
     "jira_kernel": "5.14.0-761.8937_3022349503.el9.x86_64",
@@ -4912,12 +4926,14 @@
     "inventory": "conf/inventory/ocpvirt-rhel-9.0.yaml",
     "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel90-iso-custom",
     "repo_url": "https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm",
-    "start_time": "2026-12-10T12:52:34.664609"
+    "start_time": "2026-12-11T11:44:25.231175",
+    "expected_baseline_url": "https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2",
+    "expected_baseline_kernel": "5.14.0-70.13.1.el9_0"
   },
   "RHEL-294203:post": {
     "jira_id": "RHEL-294203",
     "status": "skipped",
-    "reason": "Skipped test: post brew RPM preflight failed \u2014 brew RPM: HTTPSConnectionPool(host='download2.engineering.redhat.com', port=443): Max retries exceeded with url: /brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1004)'))) (https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm)",
+    "reason": "Baseline not met: no_datasource_mapping; expected baseline URL for validation: https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2 (kernel 5.14.0-70.13.1.el9_0)",
     "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-294203' --log-dir './data/logs/kernel-logs/RHEL-294203_post' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_post_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.xlarge' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config post='https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.0.yaml'",
     "verification_type": "post",
     "jira_kernel": "5.14.0-765.9263_3094928106.el9.x86_64",
@@ -4926,12 +4942,14 @@
     "inventory": "conf/inventory/ocpvirt-rhel-9.0.yaml",
     "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel90-iso-custom",
     "repo_url": "https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm",
-    "start_time": "2026-12-10T12:52:44.788809"
+    "start_time": "2026-12-11T11:44:25.231282",
+    "expected_baseline_url": "https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2",
+    "expected_baseline_kernel": "5.14.0-70.13.1.el9_0"
   },
   "RHEL-295135:post": {
     "jira_id": "RHEL-295135",
     "status": "skipped",
-    "reason": "Skipped test: post brew RPM preflight failed \u2014 brew RPM: HTTPSConnectionPool(host='download2.engineering.redhat.com', port=443): Max retries exceeded with url: /brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1004)'))) (https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm)",
+    "reason": "Baseline not met: no_datasource_mapping; expected baseline URL for validation: https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2 (kernel 5.14.0-70.13.1.el9_0)",
     "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-295135' --log-dir './data/logs/kernel-logs/RHEL-295135_post' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_post_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.xlarge' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config post='https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.0.yaml'",
     "verification_type": "post",
     "jira_kernel": "5.14.0-762.9152_3038233236.el9.x86_64",
@@ -4940,12 +4958,14 @@
     "inventory": "conf/inventory/ocpvirt-rhel-9.0.yaml",
     "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel90-iso-custom",
     "repo_url": "https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm",
-    "start_time": "2026-12-10T12:52:54.905874"
+    "start_time": "2026-12-11T11:44:25.231380",
+    "expected_baseline_url": "https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2",
+    "expected_baseline_kernel": "5.14.0-70.13.1.el9_0"
   },
   "RHEL-295157:post": {
     "jira_id": "RHEL-295157",
     "status": "skipped",
-    "reason": "Skipped test: post brew RPM preflight failed \u2014 brew RPM: HTTPSConnectionPool(host='download2.engineering.redhat.com', port=443): Max retries exceeded with url: /brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1004)'))) (https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm)",
+    "reason": "Baseline not met: no_datasource_mapping; expected baseline URL for validation: https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2 (kernel 5.14.0-70.13.1.el9_0)",
     "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-295157' --log-dir './data/logs/kernel-logs/RHEL-295157_post' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_post_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.xlarge' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config post='https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.0.yaml'",
     "verification_type": "post",
     "jira_kernel": "5.14.0-763.9153_3038418532.el9.x86_64",
@@ -4954,12 +4974,14 @@
     "inventory": "conf/inventory/ocpvirt-rhel-9.0.yaml",
     "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel90-iso-custom",
     "repo_url": "https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm",
-    "start_time": "2026-12-10T12:53:05.033315"
+    "start_time": "2026-12-11T11:44:25.232295",
+    "expected_baseline_url": "https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2",
+    "expected_baseline_kernel": "5.14.0-70.13.1.el9_0"
   },
   "RHEL-299717:post": {
     "jira_id": "RHEL-299717",
     "status": "skipped",
-    "reason": "Skipped test: post brew RPM preflight failed \u2014 brew RPM: HTTPSConnectionPool(host='download2.engineering.redhat.com', port=443): Max retries exceeded with url: /brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1004)'))) (https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm)",
+    "reason": "Baseline not met: no_datasource_mapping; expected baseline URL for validation: https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2 (kernel 5.14.0-70.13.1.el9_0)",
     "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-299717' --log-dir './data/logs/kernel-logs/RHEL-299717_post' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_post_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.xlarge' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config post='https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.0.yaml'",
     "verification_type": "post",
     "jira_kernel": "5.14.0-761.8936_3022251470.el9.x86_64",
@@ -4968,7 +4990,9 @@
     "inventory": "conf/inventory/ocpvirt-rhel-9.0.yaml",
     "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel90-iso-custom",
     "repo_url": "https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/771.el9/x86_64/kernel-5.14.0-771.el9.x86_64.rpm",
-    "start_time": "2026-12-10T12:53:15.166523"
+    "start_time": "2026-12-11T11:44:25.232486",
+    "expected_baseline_url": "https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2",
+    "expected_baseline_kernel": "5.14.0-70.13.1.el9_0"
   },
   "RHEL-227173:post": {
     "jira_id": "RHEL-227173",
@@ -5760,5 +5784,41 @@
     "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-327395_pre.log",
     "duration_seconds": 7066
+  },
+  "RHEL-292781:post": {
+    "jira_id": "RHEL-292781",
+    "status": "skipped",
+    "reason": "Baseline not met: no_datasource_mapping; expected baseline URL for validation: https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2 (kernel 5.14.0-70.13.1.el9_0)",
+    "platform": "rhel-9",
+    "jira_kernel": "5.14.0-759.9042_2993238937.el9.x86_64",
+    "fix_version": "rhel-9.10",
+    "verification_type": "post",
+    "expected_baseline_url": "https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2",
+    "expected_baseline_kernel": "5.14.0-70.13.1.el9_0",
+    "start_time": "2026-12-11T11:44:25.233623"
+  },
+  "RHEL-303340:post": {
+    "jira_id": "RHEL-303340",
+    "status": "skipped",
+    "reason": "Baseline not met: no_datasource_mapping; expected baseline URL for validation: https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2 (kernel 5.14.0-70.13.1.el9_0)",
+    "platform": "rhel-9",
+    "jira_kernel": "5.14.0-763.9158_3040785766.el9.x86_64",
+    "fix_version": "rhel-9.10",
+    "verification_type": "post",
+    "expected_baseline_url": "https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2",
+    "expected_baseline_kernel": "5.14.0-70.13.1.el9_0",
+    "start_time": "2026-12-11T11:44:25.233945"
+  },
+  "RHEL-312382:post": {
+    "jira_id": "RHEL-312382",
+    "status": "skipped",
+    "reason": "Baseline not met: no_datasource_mapping; expected baseline URL for validation: https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2 (kernel 5.14.0-70.13.1.el9_0)",
+    "platform": "rhel-9",
+    "jira_kernel": "5.14.0-765.9257_3093520449.el9.x86_64",
+    "fix_version": "rhel-9.10",
+    "verification_type": "post",
+    "expected_baseline_url": "https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2",
+    "expected_baseline_kernel": "5.14.0-70.13.1.el9_0",
+    "start_time": "2026-12-11T11:44:25.234222"
   }
 }
