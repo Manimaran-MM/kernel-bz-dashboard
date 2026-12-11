@@ -5216,12 +5216,11 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-312375_pre_20261211-185438",
     "start_time": "2026-12-11T18:54:38.065943",
-    "status": "running",
-    "end_time": "2026-12-10T21:42:52.148199",
-    "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "status": "success",
+    "end_time": "2026-12-11T20:18:23.782933",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-312375_pre.log",
-    "duration_seconds": 3175
+    "duration_seconds": 5026
   },
   "RHEL-321637:pre": {
     "jira_id": "RHEL-321637",
