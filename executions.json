@@ -3625,12 +3625,12 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-242355_pre_20261211-124512",
     "start_time": "2026-12-11T12:45:12.163337",
-    "status": "running",
-    "end_time": "2026-12-10T13:55:16.252998",
+    "status": "failed",
+    "end_time": "2026-12-11T13:11:41.054094",
     "return_code": 1,
     "reason": "Command exited with return code 1",
     "terminal_log": "data/terminal_output_RHEL-242355_pre.log",
-    "duration_seconds": 1659
+    "duration_seconds": 1589
   },
   "RHEL-242350:pre": {
     "jira_id": "RHEL-242350",
