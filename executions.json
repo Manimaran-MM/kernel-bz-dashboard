@@ -5223,12 +5223,11 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-227163_pre_20261210-224230",
     "start_time": "2026-12-10T22:42:30.630570",
-    "status": "running",
-    "end_time": "2026-12-09T20:20:03.526529",
-    "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "status": "success",
+    "end_time": "2026-12-11T00:20:42.790505",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-227163_pre.log",
-    "duration_seconds": 1029
+    "duration_seconds": 5892
   },
   "RHEL-312774:pre": {
     "jira_id": "RHEL-312774",
