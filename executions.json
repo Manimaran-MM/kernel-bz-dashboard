@@ -5641,8 +5641,7 @@
   },
   "RHEL-295154:post": {
     "jira_id": "RHEL-295154",
-    "status": "running",
-    "reason": "Skipped test: post brew RPM preflight failed \u2014 brew RPM: HTTPSConnectionPool(host='download2.engineering.redhat.com', port=443): Max retries exceeded with url: /brewroot/vol/rhel-9/packages/kernel/5.14.0/687.73.1.el9_8/x86_64/kernel-5.14.0-687.73.1.el9_8.x86_64.rpm (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1004)'))) (https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/687.73.1.el9_8/x86_64/kernel-5.14.0-687.73.1.el9_8.x86_64.rpm)",
+    "status": "success",
     "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-295154' --log-dir /app/data/logs/kernel-logs/RHEL-295154_post --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_post_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.xlarge' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config post='https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/687.73.1.el9_8/x86_64/kernel-5.14.0-687.73.1.el9_8.x86_64.rpm' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.8.yaml'",
     "verification_type": "post",
     "jira_kernel": "5.14.0-687.66.1.8758_3038260049.el9_8.x86_64",
@@ -5654,7 +5653,11 @@
     "start_time": "2026-12-12T22:48:23.358382",
     "rhosd_kernel": "datasource://ceph-jenkins--runtime-int/rhel98-iso-custom",
     "rhbuild": "9.1",
-    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-295154_post_20261212-224823"
+    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-295154_post_20261212-224823",
+    "end_time": "2026-12-13T00:26:36.868643",
+    "return_code": 0,
+    "terminal_log": "data/terminal_output_RHEL-295154_post.log",
+    "duration_seconds": 5894
   },
   "RHEL-300018:post": {
     "jira_id": "RHEL-300018",
