@@ -3215,18 +3215,21 @@
   },
   "RHEL-271420:pre": {
     "jira_id": "RHEL-271420",
-    "status": "skipped",
+    "status": "running",
     "reason": "Skipped test: pre CKI yum repo preflight failed \u2014 repodata/primary: HTTP 404 (https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2887251267/publish_x86_64/16764580724/artifacts/repo/4.18.0-553.168.1.el8_10.10873_2887251220.x86_64/repodata/b731c78c4edce78ccf2e8d85bdb2e524c627a3443463155eaa471229b61b27ae-primary.xml.gz)",
     "inventory": "conf/inventory/ocpvirt-rhel-9.4.yaml",
     "platform": "rhel-9",
-    "jira_kernel": "4.18.0-553.168.1.el8_10.10873_2887251220.x86_64",
+    "jira_kernel": "4.18.0-553.197.1.el8_10.10873_3184848946.x86_64",
     "fix_version": "rhel-8.10.z",
     "verification_type": "pre",
     "baseline_datasource": "datasource://rhel8",
-    "start_time": "2026-12-10T12:43:33.292459",
-    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-271420' --log-dir './data/logs/kernel-logs/RHEL-271420_pre' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '7.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification_rhel8_client.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification_rhel8_client.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --inventory 'conf/inventory/ocpvirt-rhel-9.4.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2887251267/publish_x86_64/16764580724/artifacts/repo/4.18.0-553.168.1.el8_10.10873_2887251220.x86_64/' --build 'z9' --skip-sos-report --store",
+    "start_time": "2026-12-14T06:01:38.840932",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-271420' --log-dir /app/data/logs/kernel-logs/RHEL-271420_pre --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '7.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification_rhel8_client.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification_rhel8_client.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --inventory 'conf/inventory/ocpvirt-rhel-9.4.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/3184849556/publish_x86_64/18876794719/artifacts/repo/4.18.0-553.197.1.el8_10.10873_3184848946.x86_64/' --build 'z9' --skip-sos-report --store",
     "baseline_image": "datasource://rhel810",
-    "repo_url": "https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2887251267/publish_x86_64/16764580724/artifacts/repo/4.18.0-553.168.1.el8_10.10873_2887251220.x86_64/"
+    "repo_url": "https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2887251267/publish_x86_64/16764580724/artifacts/repo/4.18.0-553.168.1.el8_10.10873_2887251220.x86_64/",
+    "rhosd_kernel": "datasource://rhel810",
+    "rhbuild": "7.1",
+    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-271420_pre_20261214-060138"
   },
   "RHEL-227076:pre": {
     "jira_id": "RHEL-227076",
