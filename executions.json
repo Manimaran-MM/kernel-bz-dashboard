@@ -5256,12 +5256,11 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-309394_pre_20261214-220538",
     "start_time": "2026-12-14T22:05:38.592269",
-    "status": "running",
-    "end_time": "2026-12-11T18:53:28.271882",
-    "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "status": "success",
+    "end_time": "2026-12-14T23:32:34.090106",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-309394_pre.log",
-    "duration_seconds": 5593
+    "duration_seconds": 5215
   },
   "RHEL-312375:pre": {
     "jira_id": "RHEL-312375",
