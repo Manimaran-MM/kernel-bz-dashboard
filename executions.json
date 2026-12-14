@@ -309,7 +309,7 @@
     "rhbuild": "5.3",
     "verification_type": "pre",
     "log_dir": "/ceph/ceph-qe-logs/manim/logs/kernel-logs/RHEL-142088_pre",
-    "start_time": "2026-12-11T11:44:04.902653",
+    "start_time": "2026-12-14T17:37:17.440918",
     "status": "excluded",
     "end_time": "2026-06-04T18:29:11.724770",
     "return_code": 1,
@@ -506,7 +506,7 @@
     "rhbuild": "5.3",
     "verification_type": "pre",
     "log_dir": "/ceph/ceph-qe-logs/manim/logs/kernel-logs/RHEL-143869_pre",
-    "start_time": "2026-12-11T11:44:04.902645",
+    "start_time": "2026-12-14T17:37:17.440911",
     "status": "excluded",
     "end_time": "2026-06-04T20:13:16.647027",
     "return_code": 1,
@@ -2736,7 +2736,7 @@
     "jira_kernel": "5.14.0-741.1.1.7219_2811171106.el9_9.x86_64",
     "fix_version": "rhel-9.9.z",
     "verification_type": "pre",
-    "start_time": "2026-12-11T11:44:25.230164"
+    "start_time": "2026-12-14T18:02:05.964258"
   },
   "RHEL-299995:pre": {
     "jira_id": "RHEL-299995",
@@ -3630,9 +3630,9 @@
     "platform": "rhel-9",
     "rhbuild": "9.1",
     "verification_type": "pre",
-    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-242355_pre_20261211-124512",
-    "start_time": "2026-12-11T12:45:12.163337",
-    "status": "failed",
+    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-242355_pre_20261214-193952",
+    "start_time": "2026-12-14T19:39:52.444682",
+    "status": "running",
     "end_time": "2026-12-11T13:11:41.054094",
     "return_code": 1,
     "reason": "Command exited with return code 1",
@@ -4737,7 +4737,7 @@
     "jira_kernel": "3.10.0-1160.171.1.el7.1247_3125599923.x86_64",
     "fix_version": "rhel-7.9.z",
     "verification_type": "pre",
-    "start_time": "2026-12-11T11:44:25.232817"
+    "start_time": "2026-12-14T18:02:05.964518"
   },
   "RHEL-237480:pre": {
     "jira_id": "RHEL-237480",
@@ -4747,7 +4747,7 @@
     "jira_kernel": "3.10.0-1160.171.1.el7.1247_3125599923.x86_64",
     "fix_version": "rhel-7.9.z",
     "verification_type": "pre",
-    "start_time": "2026-12-11T11:44:25.233069"
+    "start_time": "2026-12-14T18:02:05.964732"
   },
   "RHEL-240711:pre": {
     "jira_id": "RHEL-240711",
@@ -4757,7 +4757,7 @@
     "jira_kernel": "3.10.0-1160.171.1.el7.1247_3125599923.x86_64",
     "fix_version": "rhel-7.9.z",
     "verification_type": "pre",
-    "start_time": "2026-12-11T11:44:25.233336"
+    "start_time": "2026-12-14T18:02:05.964933"
   },
   "RHEL-227181:pre": {
     "jira_id": "RHEL-227181",
