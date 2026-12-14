@@ -3047,8 +3047,8 @@
   },
   "RHEL-227071:pre": {
     "jira_id": "RHEL-227071",
-    "status": "running",
-    "reason": "Skipped test: pre CKI yum repo preflight failed \u2014 repodata/primary: HTTP 404 (https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2797826734/publish_x86_64/16156849546/artifacts/repo/4.18.0-553.158.1.el8_10.10148_2797826368.x86_64/repodata/f59476e8a0f68b7a0c61fdcc0aae384e32b86a0985acd08148e585e92b122437-primary.xml.gz)",
+    "status": "failed",
+    "reason": "Command exited with return code 1",
     "inventory": "conf/inventory/ocpvirt-rhel-9.4.yaml",
     "platform": "rhel-9",
     "jira_kernel": "4.18.0-553.197.1.el8_10.10148_3184853917.x86_64",
@@ -3061,10 +3061,10 @@
     "rhosd_kernel": "datasource://rhel810",
     "rhbuild": "7.1",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-227071_pre_20261214-071940",
-    "end_time": "2026-11-30T21:05:21.912046",
+    "end_time": "2026-12-14T07:58:18.897099",
     "return_code": 1,
     "terminal_log": "data/terminal_output_RHEL-227071_pre.log",
-    "duration_seconds": 1941,
+    "duration_seconds": 2319,
     "repo_url": "https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2797826734/publish_x86_64/16156849546/artifacts/repo/4.18.0-553.158.1.el8_10.10148_2797826368.x86_64/"
   },
   "RHEL-227869:pre": {
