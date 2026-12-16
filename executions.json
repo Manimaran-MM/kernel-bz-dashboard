@@ -4458,12 +4458,11 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-271434_pre_20261216-121305",
     "start_time": "2026-12-16T12:13:05.193559",
-    "status": "running",
-    "end_time": "2026-12-14T01:44:00.472644",
-    "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "status": "success",
+    "end_time": "2026-12-16T13:35:38.728434",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-271434_pre.log",
-    "duration_seconds": 2714,
+    "duration_seconds": 4954,
     "repo_url": "https://s3.amazonaws.com/arr-cki-prod-trusted-artifacts/trusted-artifacts/2887258204/publish_x86_64/16764624871/artifacts/repo/6.12.0-271.3577_2887258017.el10.x86_64/"
   },
   "RHEL-271432:pre": {
