@@ -4479,12 +4479,11 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-271432_pre_20261216-104046",
     "start_time": "2026-12-16T10:40:46.234779",
-    "status": "running",
-    "end_time": "2026-12-02T00:26:57.817801",
-    "return_code": 1,
-    "reason": "Skipped test: pre CKI yum repo preflight failed \u2014 repodata/primary: HTTP 404 (https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2887253409/publish_x86_64/16764595030/artifacts/repo/6.12.0-264.7.1.2441_2887253353.el10_3.x86_64/repodata/f6d739614be2a8d37e8f0d40f6da09f5694669f01a11698d23ce005dc1efbe50-primary.xml.gz)",
+    "status": "success",
+    "end_time": "2026-12-16T12:11:26.214902",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-271432_pre.log",
-    "duration_seconds": 1589,
+    "duration_seconds": 5440,
     "repo_url": "https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2887253409/publish_x86_64/16764595030/artifacts/repo/6.12.0-264.7.1.2441_2887253353.el10_3.x86_64/"
   },
   "RHEL-315354:pre": {
