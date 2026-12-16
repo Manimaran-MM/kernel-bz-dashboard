@@ -6092,7 +6092,7 @@
   },
   "RHEL-303340:post": {
     "jira_id": "RHEL-303340",
-    "status": "skipped",
+    "status": "running",
     "reason": "Baseline not met: no_datasource_mapping; expected baseline URL for validation: https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2 (kernel 5.14.0-70.13.1.el9_0)",
     "platform": "rhel-9",
     "jira_kernel": "5.14.0-763.9158_3040785766.el9.x86_64",
@@ -6100,7 +6100,13 @@
     "verification_type": "post",
     "expected_baseline_url": "https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2",
     "expected_baseline_kernel": "5.14.0-70.13.1.el9_0",
-    "start_time": "2026-12-11T11:44:25.233945"
+    "start_time": "2026-12-16T04:12:29.476782",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-303340' --log-dir /app/data/logs/kernel-logs/RHEL-303340_post --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_post_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.xlarge' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config post='https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/774.el9/x86_64/kernel-5.14.0-774.el9.x86_64.rpm' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.0.yaml'",
+    "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel90-iso-custom",
+    "rhosd_kernel": "datasource://ceph-jenkins--runtime-int/rhel90-iso-custom",
+    "inventory": "conf/inventory/ocpvirt-rhel-9.0.yaml",
+    "rhbuild": "9.1",
+    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-303340_post_20261216-041229"
   },
   "RHEL-312382:post": {
     "jira_id": "RHEL-312382",
