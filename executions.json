@@ -3047,7 +3047,7 @@
   },
   "RHEL-227071:pre": {
     "jira_id": "RHEL-227071",
-    "status": "running",
+    "status": "failed",
     "reason": "Command exited with return code 1",
     "inventory": "conf/inventory/ocpvirt-rhel-9.4.yaml",
     "platform": "rhel-9",
@@ -3061,10 +3061,10 @@
     "rhosd_kernel": "datasource://rhel810",
     "rhbuild": "7.1",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-227071_pre_20261216-084637",
-    "end_time": "2026-12-14T07:58:18.897099",
+    "end_time": "2026-12-16T09:27:57.075157",
     "return_code": 1,
     "terminal_log": "data/terminal_output_RHEL-227071_pre.log",
-    "duration_seconds": 2319,
+    "duration_seconds": 2479,
     "repo_url": "https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2797826734/publish_x86_64/16156849546/artifacts/repo/4.18.0-553.158.1.el8_10.10148_2797826368.x86_64/"
   },
   "RHEL-227869:pre": {
