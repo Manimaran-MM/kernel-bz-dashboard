@@ -6070,8 +6070,8 @@
   },
   "RHEL-292781:post": {
     "jira_id": "RHEL-292781",
-    "status": "running",
-    "reason": "Baseline not met: no_datasource_mapping; expected baseline URL for validation: https://download.eng.pnq.redhat.com/rhel-9/rel-eng/RHEL-9/latest-RHEL-9.0/compose/BaseOS/x86_64/images/rhel-guest-image-9.0-20220420.0.x86_64.qcow2 (kernel 5.14.0-70.13.1.el9_0)",
+    "status": "failed",
+    "reason": "Command exited with return code 1",
     "platform": "rhel-9",
     "jira_kernel": "5.14.0-759.9042_2993238937.el9.x86_64",
     "fix_version": "rhel-9.10",
@@ -6084,7 +6084,11 @@
     "rhosd_kernel": "datasource://ceph-jenkins--runtime-int/rhel90-iso-custom",
     "inventory": "conf/inventory/ocpvirt-rhel-9.0.yaml",
     "rhbuild": "9.1",
-    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-292781_post_20261216-031331"
+    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-292781_post_20261216-031331",
+    "end_time": "2026-12-16T04:11:23.794394",
+    "return_code": 1,
+    "terminal_log": "data/terminal_output_RHEL-292781_post.log",
+    "duration_seconds": 3472
   },
   "RHEL-303340:post": {
     "jira_id": "RHEL-303340",
