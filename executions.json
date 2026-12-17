@@ -6426,5 +6426,20 @@
     "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-270689_post.log",
     "duration_seconds": 5329
+  },
+  "RHEL-237475:post": {
+    "jira_id": "RHEL-237475",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-237475' --log-dir /app/data/logs/kernel-logs/RHEL-237475_post --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '7.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification_rhel8_client.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_post_verification_rhel8_client.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --inventory 'conf/inventory/ocpvirt-rhel-9.4.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.xlarge' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config post='https://download2.engineering.redhat.com/brewroot/vol/rhel-8/packages/kernel/4.18.0/477.187.1.el8_8/x86_64/kernel-4.18.0-477.187.1.el8_8.x86_64.rpm' --build 'z9' --skip-sos-report --store",
+    "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel88-iso-custom",
+    "rhosd_kernel": "datasource://ceph-jenkins--runtime-int/rhel88-iso-custom",
+    "jira_kernel": "4.18.0-477.174.1.el8_8.11042_2925902551.x86_64",
+    "fix_version": "rhel-8.8.0.z",
+    "inventory": "conf/inventory/ocpvirt-rhel-9.4.yaml",
+    "platform": "rhel-9",
+    "rhbuild": "7.1",
+    "verification_type": "post",
+    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-237475_post_20261217-182138",
+    "start_time": "2026-12-17T18:21:38.672483",
+    "status": "running"
   }
 }
