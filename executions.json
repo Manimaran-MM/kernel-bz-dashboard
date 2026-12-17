@@ -6545,5 +6545,20 @@
     "reason": "Command exited with return code 1",
     "terminal_log": "data/terminal_output_RHEL-226256_post.log",
     "duration_seconds": 1842
+  },
+  "RHEL-227869:post": {
+    "jira_id": "RHEL-227869",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-227869' --log-dir /app/data/logs/kernel-logs/RHEL-227869_post --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '7.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification_rhel8_client.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_post_verification_rhel8_client.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --inventory 'conf/inventory/ocpvirt-rhel-9.4.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.xlarge' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config post='https://download2.engineering.redhat.com/brewroot/vol/rhel-8/packages/kernel/4.18.0/553.199.1.el8_10/x86_64/kernel-4.18.0-553.199.1.el8_10.x86_64.rpm' --build 'z9' --skip-sos-report --store",
+    "baseline_image": "datasource://rhel810",
+    "rhosd_kernel": "datasource://rhel810",
+    "jira_kernel": "4.18.0-553.184.1.el8_10.10157_3033018557.x86_64",
+    "fix_version": "rhel-8.10.z",
+    "inventory": "conf/inventory/ocpvirt-rhel-9.4.yaml",
+    "platform": "rhel-9",
+    "rhbuild": "7.1",
+    "verification_type": "post",
+    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-227869_post_20261217-233713",
+    "start_time": "2026-12-17T23:37:13.626703",
+    "status": "running"
   }
 }
