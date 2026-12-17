@@ -6440,6 +6440,10 @@
     "verification_type": "post",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-237475_post_20261217-182138",
     "start_time": "2026-12-17T18:21:38.672483",
-    "status": "running"
+    "status": "success",
+    "end_time": "2026-12-17T19:42:32.468297",
+    "return_code": 0,
+    "terminal_log": "data/terminal_output_RHEL-237475_post.log",
+    "duration_seconds": 4854
   }
 }
