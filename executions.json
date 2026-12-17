@@ -6350,5 +6350,20 @@
     "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-318061_pre.log",
     "duration_seconds": 5041
+  },
+  "RHEL-237153:post": {
+    "jira_id": "RHEL-237153",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-237153' --log-dir /app/data/logs/kernel-logs/RHEL-237153_post --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.2' --platform 'rhel-10' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_post_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --inventory 'conf/inventory/ocpvirt-rhel-10-latest.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.xlarge' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config post='https://download2.engineering.redhat.com/brewroot/vol/rhel-10/packages/kernel/6.12.0/55.126.1.el10_0/x86_64/kernel-6.12.0-55.126.1.el10_0.x86_64.rpm' --build 'z0' --skip-sos-report --store",
+    "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel100-iso-custom",
+    "rhosd_kernel": "datasource://ceph-jenkins--runtime-int/rhel100-iso-custom",
+    "jira_kernel": "6.12.0-55.109.1.2590_2925021580.el10_0.x86_64",
+    "fix_version": "rhel-10.0.z",
+    "inventory": "conf/inventory/ocpvirt-rhel-10-latest.yaml",
+    "platform": "rhel-10",
+    "rhbuild": "9.2",
+    "verification_type": "post",
+    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-237153_post_20261217-121618",
+    "start_time": "2026-12-17T12:16:18.041857",
+    "status": "running"
   }
 }
