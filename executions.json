@@ -6599,6 +6599,11 @@
     "verification_type": "post",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-263824_post_20261218-003906",
     "start_time": "2026-12-18T00:39:06.630760",
-    "status": "running"
+    "status": "failed",
+    "end_time": "2026-12-18T01:08:06.045178",
+    "return_code": 1,
+    "reason": "Command exited with return code 1",
+    "terminal_log": "data/terminal_output_RHEL-263824_post.log",
+    "duration_seconds": 1739
   }
 }
