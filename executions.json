@@ -6841,5 +6841,20 @@
     "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-330699_pre.log",
     "duration_seconds": 5097
+  },
+  "RHEL-330703:pre": {
+    "jira_id": "RHEL-330703",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-330703' --log-dir /app/data/logs/kernel-logs/RHEL-330703_pre --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://s3.amazonaws.com/arr-cki-prod-trusted-artifacts/trusted-artifacts/3194346836/publish_x86_64/18937913607/artifacts/repo/5.14.0-775.9617_3194346438.el9.x86_64/' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.0.yaml'",
+    "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel90-iso-custom",
+    "rhosd_kernel": "datasource://ceph-jenkins--runtime-int/rhel90-iso-custom",
+    "jira_kernel": "5.14.0-775.9617_3194346438.el9.x86_64",
+    "fix_version": "rhel-9.10",
+    "inventory": "conf/inventory/ocpvirt-rhel-9.0.yaml",
+    "platform": "rhel-9",
+    "rhbuild": "9.1",
+    "verification_type": "pre",
+    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-330703_pre_20261218-125531",
+    "start_time": "2026-12-18T12:55:31.714927",
+    "status": "running"
   }
 }
