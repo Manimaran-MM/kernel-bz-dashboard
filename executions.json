@@ -6714,12 +6714,11 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-330674_pre_20261219-190932",
     "start_time": "2026-12-19T19:09:32.666420",
-    "status": "running",
-    "end_time": "2026-12-18T05:04:38.478358",
-    "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "status": "success",
+    "end_time": "2026-12-19T20:35:41.757729",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-330674_pre.log",
-    "duration_seconds": 2802
+    "duration_seconds": 5169
   },
   "RHEL-330687:pre": {
     "jira_id": "RHEL-330687",
