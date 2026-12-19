@@ -6791,12 +6791,11 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-330675_pre_20261219-204134",
     "start_time": "2026-12-19T20:41:34.501505",
-    "status": "running",
-    "end_time": "2026-12-18T09:53:26.928975",
-    "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "status": "success",
+    "end_time": "2026-12-19T22:06:22.328525",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-330675_pre.log",
-    "duration_seconds": 4671
+    "duration_seconds": 5088
   },
   "RHEL-330678:pre": {
     "jira_id": "RHEL-330678",
