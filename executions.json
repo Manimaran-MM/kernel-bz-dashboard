@@ -309,7 +309,7 @@
     "rhbuild": "5.3",
     "verification_type": "pre",
     "log_dir": "/ceph/ceph-qe-logs/manim/logs/kernel-logs/RHEL-142088_pre",
-    "start_time": "2026-12-14T17:37:17.440918",
+    "start_time": "2026-12-19T07:41:51.459501",
     "status": "excluded",
     "end_time": "2026-06-04T18:29:11.724770",
     "return_code": 1,
@@ -506,7 +506,7 @@
     "rhbuild": "5.3",
     "verification_type": "pre",
     "log_dir": "/ceph/ceph-qe-logs/manim/logs/kernel-logs/RHEL-143869_pre",
-    "start_time": "2026-12-14T17:37:17.440911",
+    "start_time": "2026-12-19T07:41:51.459494",
     "status": "excluded",
     "end_time": "2026-06-04T20:13:16.647027",
     "return_code": 1,
@@ -2736,7 +2736,7 @@
     "jira_kernel": "5.14.0-741.1.1.7219_2811171106.el9_9.x86_64",
     "fix_version": "rhel-9.9.z",
     "verification_type": "pre",
-    "start_time": "2026-12-14T18:02:05.964258"
+    "start_time": "2026-12-19T07:44:32.158551"
   },
   "RHEL-299995:pre": {
     "jira_id": "RHEL-299995",
@@ -4728,7 +4728,7 @@
     "jira_kernel": "3.10.0-1160.171.1.el7.1247_3125599923.x86_64",
     "fix_version": "rhel-7.9.z",
     "verification_type": "pre",
-    "start_time": "2026-12-14T18:02:05.964518"
+    "start_time": "2026-12-19T07:44:32.158717"
   },
   "RHEL-237480:pre": {
     "jira_id": "RHEL-237480",
@@ -4738,7 +4738,7 @@
     "jira_kernel": "3.10.0-1160.171.1.el7.1247_3125599923.x86_64",
     "fix_version": "rhel-7.9.z",
     "verification_type": "pre",
-    "start_time": "2026-12-14T18:02:05.964732"
+    "start_time": "2026-12-19T07:44:32.158826"
   },
   "RHEL-240711:pre": {
     "jira_id": "RHEL-240711",
@@ -4748,7 +4748,7 @@
     "jira_kernel": "3.10.0-1160.171.1.el7.1247_3125599923.x86_64",
     "fix_version": "rhel-7.9.z",
     "verification_type": "pre",
-    "start_time": "2026-12-14T18:02:05.964933"
+    "start_time": "2026-12-19T07:44:32.158931"
   },
   "RHEL-227181:pre": {
     "jira_id": "RHEL-227181",
@@ -6856,5 +6856,19 @@
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-330703_pre_20261218-125531",
     "start_time": "2026-12-18T12:55:31.714927",
     "status": "running"
+  },
+  "RHEL-318181:pre": {
+    "jira_id": "RHEL-318181",
+    "status": "skipped",
+    "reason": "Skipped test: pre CKI yum repo preflight failed \u2014 repomd.xml: HTTPSConnectionPool(host='s3.us-east-1.amazonaws.com', port=443): Max retries exceeded with url: /arr-cki-prod-internal-artifacts/internal-artifacts/3134859797/publish_x86_64/18507084531/artifacts/repo/6.12.0-264.22.1.3498_3134859387.el10_3.x86_64/repodata/repomd.xml?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA2S63PYCGVLZAGPR5%2F20261219%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261219T084855Z&X-Amz-Expires=300&X-Amz-SignedHeaders=host&X-Amz-Signature=b66ab69a0d3ab72094cb5a1b851b7d695a8bfc365392e8e2cfe1d721fbd3e2d9 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f6b2c10d7d0>, 'Connection to s3.us-east-1.amazonaws.com timed out. (connect timeout=30)'))",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-318181' --log-dir './data/logs/kernel-logs/RHEL-318181_pre' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.2' --platform 'rhel-10' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --inventory 'conf/inventory/ocpvirt-rhel-10-latest.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/3134859797/publish_x86_64/18507084531/artifacts/repo/6.12.0-264.22.1.3498_3134859387.el10_3.x86_64/' --build 'z0' --skip-sos-report --store",
+    "verification_type": "pre",
+    "jira_kernel": "6.12.0-264.22.1.3498_3134859387.el10_3.x86_64",
+    "fix_version": "rhel-10.3.z",
+    "platform": "rhel-10",
+    "inventory": "conf/inventory/ocpvirt-rhel-10-latest.yaml",
+    "baseline_image": "datasource://rhel10",
+    "repo_url": "https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/3134859797/publish_x86_64/18507084531/artifacts/repo/6.12.0-264.22.1.3498_3134859387.el10_3.x86_64/",
+    "start_time": "2026-12-19T08:52:55.312297"
   }
 }
