@@ -6733,12 +6733,12 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-330687_pre_20261219-203752",
     "start_time": "2026-12-19T20:37:52.345672",
-    "status": "running",
-    "end_time": "2026-12-18T05:46:49.945784",
+    "status": "failed",
+    "end_time": "2026-12-19T20:41:10.161259",
     "return_code": 1,
     "reason": "Command exited with return code 1",
     "terminal_log": "data/terminal_output_RHEL-330687_pre.log",
-    "duration_seconds": 2465
+    "duration_seconds": 198
   },
   "RHEL-330702:pre": {
     "jira_id": "RHEL-330702",
