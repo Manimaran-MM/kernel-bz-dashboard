@@ -6846,8 +6846,8 @@
     "platform": "rhel-9",
     "rhbuild": "9.1",
     "verification_type": "pre",
-    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-330703_pre_20261218-125531",
-    "start_time": "2026-12-18T12:55:31.714927",
+    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-330703_pre_20261219-220759",
+    "start_time": "2026-12-19T22:07:59.403532",
     "status": "running"
   },
   "RHEL-318181:pre": {
