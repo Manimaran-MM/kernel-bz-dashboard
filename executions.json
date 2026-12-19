@@ -2558,12 +2558,12 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-292763_pre_20261219-092335",
     "start_time": "2026-12-19T09:23:35.915160",
-    "status": "running",
-    "end_time": "2026-12-14T20:39:13.326949",
+    "status": "failed",
+    "end_time": "2026-12-19T09:50:08.846869",
     "return_code": 1,
     "reason": "Command exited with return code 1",
     "terminal_log": "data/terminal_output_RHEL-292763_pre.log",
-    "duration_seconds": 2046
+    "duration_seconds": 1593
   },
   "RHEL-240891:pre": {
     "jira_id": "RHEL-240891",
