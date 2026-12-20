@@ -6940,6 +6940,11 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-319207_pre_20261220-025156",
     "start_time": "2026-12-20T02:51:56.079291",
-    "status": "running"
+    "status": "failed",
+    "end_time": "2026-12-20T03:08:25.782094",
+    "return_code": 1,
+    "reason": "Command exited with return code 1",
+    "terminal_log": "data/terminal_output_RHEL-319207_pre.log",
+    "duration_seconds": 990
   }
 }
