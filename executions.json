@@ -7276,5 +7276,20 @@
     "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-318063_pre.log",
     "duration_seconds": 4686
+  },
+  "RHEL-317739:pre": {
+    "jira_id": "RHEL-317739",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-317739' --log-dir /app/data/logs/kernel-logs/RHEL-317739_pre --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/3131772036/publish_x86_64/18482534118/artifacts/repo/5.14.0-741.28.1.9149_3131771644.el9_9.x86_64/' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.9.yaml'",
+    "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel99-iso-custom",
+    "rhosd_kernel": "datasource://ceph-jenkins--runtime-int/rhel99-iso-custom",
+    "jira_kernel": "5.14.0-741.28.1.9149_3131771644.el9_9.x86_64",
+    "fix_version": "rhel-9.9.z",
+    "inventory": "conf/inventory/ocpvirt-rhel-9.9.yaml",
+    "platform": "rhel-9",
+    "rhbuild": "9.1",
+    "verification_type": "pre",
+    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-317739_pre_20261220-224055",
+    "start_time": "2026-12-20T22:40:55.857181",
+    "status": "running"
   }
 }
