@@ -7050,12 +7050,11 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-318229_pre_20261222-144920",
     "start_time": "2026-12-22T14:49:20.397006",
-    "status": "running",
-    "end_time": "2026-12-20T08:49:31.574074",
-    "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "status": "success",
+    "end_time": "2026-12-22T16:14:09.490292",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-318229_pre.log",
-    "duration_seconds": 869
+    "duration_seconds": 5089
   },
   "RHEL-318036:pre": {
     "jira_id": "RHEL-318036",
