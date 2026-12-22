@@ -6955,12 +6955,11 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-318019_pre_20261222-122545",
     "start_time": "2026-12-22T12:25:45.295249",
-    "status": "running",
-    "end_time": "2026-12-20T03:51:36.120236",
-    "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "status": "success",
+    "end_time": "2026-12-22T13:34:36.466912",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-318019_pre.log",
-    "duration_seconds": 2384
+    "duration_seconds": 4131
   },
   "RHEL-319215:pre": {
     "jira_id": "RHEL-319215",
