@@ -6054,8 +6054,7 @@
   },
   "RHEL-292781:post": {
     "jira_id": "RHEL-292781",
-    "status": "running",
-    "reason": "Command exited with return code 1",
+    "status": "success",
     "platform": "rhel-9",
     "jira_kernel": "5.14.0-759.9042_2993238937.el9.x86_64",
     "fix_version": "rhel-9.10",
@@ -6069,10 +6068,10 @@
     "inventory": "conf/inventory/ocpvirt-rhel-9.0.yaml",
     "rhbuild": "9.1",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-292781_post_20261222-050915",
-    "end_time": "2026-12-19T17:14:52.156191",
-    "return_code": 1,
+    "end_time": "2026-12-22T06:38:59.883122",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-292781_post.log",
-    "duration_seconds": 4859
+    "duration_seconds": 5384
   },
   "RHEL-303340:post": {
     "jira_id": "RHEL-303340",
