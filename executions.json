@@ -309,7 +309,7 @@
     "rhbuild": "5.3",
     "verification_type": "pre",
     "log_dir": "/ceph/ceph-qe-logs/manim/logs/kernel-logs/RHEL-142088_pre",
-    "start_time": "2026-12-19T07:41:51.459501",
+    "start_time": "2026-12-22T03:17:53.458779",
     "status": "excluded",
     "end_time": "2026-06-04T18:29:11.724770",
     "return_code": 1,
@@ -506,7 +506,7 @@
     "rhbuild": "5.3",
     "verification_type": "pre",
     "log_dir": "/ceph/ceph-qe-logs/manim/logs/kernel-logs/RHEL-143869_pre",
-    "start_time": "2026-12-19T07:41:51.459494",
+    "start_time": "2026-12-22T03:17:53.458774",
     "status": "excluded",
     "end_time": "2026-06-04T20:13:16.647027",
     "return_code": 1,
@@ -2736,7 +2736,7 @@
     "jira_kernel": "5.14.0-741.1.1.7219_2811171106.el9_9.x86_64",
     "fix_version": "rhel-9.9.z",
     "verification_type": "pre",
-    "start_time": "2026-12-19T07:44:32.158551"
+    "start_time": "2026-12-22T03:18:13.729935"
   },
   "RHEL-299995:pre": {
     "jira_id": "RHEL-299995",
@@ -3626,9 +3626,9 @@
     "platform": "rhel-9",
     "rhbuild": "9.1",
     "verification_type": "pre",
-    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-242355_pre_20261219-090439",
-    "start_time": "2026-12-19T09:04:39.595801",
-    "status": "failed",
+    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-242355_pre_20261222-041856",
+    "start_time": "2026-12-22T04:18:56.679803",
+    "status": "running",
     "end_time": "2026-12-19T09:22:32.515223",
     "return_code": 1,
     "reason": "Command exited with return code 1",
@@ -4727,7 +4727,7 @@
     "jira_kernel": "3.10.0-1160.171.1.el7.1247_3125599923.x86_64",
     "fix_version": "rhel-7.9.z",
     "verification_type": "pre",
-    "start_time": "2026-12-19T07:44:32.158717"
+    "start_time": "2026-12-22T03:18:13.730393"
   },
   "RHEL-237480:pre": {
     "jira_id": "RHEL-237480",
@@ -4737,7 +4737,7 @@
     "jira_kernel": "3.10.0-1160.171.1.el7.1247_3125599923.x86_64",
     "fix_version": "rhel-7.9.z",
     "verification_type": "pre",
-    "start_time": "2026-12-19T07:44:32.158826"
+    "start_time": "2026-12-22T03:18:13.730843"
   },
   "RHEL-240711:pre": {
     "jira_id": "RHEL-240711",
@@ -4747,7 +4747,7 @@
     "jira_kernel": "3.10.0-1160.171.1.el7.1247_3125599923.x86_64",
     "fix_version": "rhel-7.9.z",
     "verification_type": "pre",
-    "start_time": "2026-12-19T07:44:32.158931"
+    "start_time": "2026-12-22T03:18:13.731305"
   },
   "RHEL-227181:pre": {
     "jira_id": "RHEL-227181",
@@ -7333,5 +7333,15 @@
     "reason": "Command exited with return code 1",
     "terminal_log": "data/terminal_output_RHEL-242348_pre.log",
     "duration_seconds": 4843
+  },
+  "RHEL-331232:pre": {
+    "jira_id": "RHEL-331232",
+    "status": "skipped",
+    "reason": "Baseline not met: no_datasource_mapping",
+    "platform": "rhel-7",
+    "jira_kernel": "3.10.0-1160.175.1.el7.1409_3196708947.x86_64",
+    "fix_version": "rhel-7.9.z",
+    "verification_type": "pre",
+    "start_time": "2026-12-22T03:18:13.731749"
   }
 }
