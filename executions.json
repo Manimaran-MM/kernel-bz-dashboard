@@ -6917,12 +6917,11 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-318234_pre_20261222-092547",
     "start_time": "2026-12-22T09:25:47.545067",
-    "status": "running",
-    "end_time": "2026-12-20T02:50:52.035265",
-    "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "status": "success",
+    "end_time": "2026-12-22T11:00:46.046282",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-318234_pre.log",
-    "duration_seconds": 2884
+    "duration_seconds": 5699
   },
   "RHEL-319207:pre": {
     "jira_id": "RHEL-319207",
