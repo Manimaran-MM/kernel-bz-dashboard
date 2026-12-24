@@ -7558,5 +7558,20 @@
     "baseline_datasource": "datasource://rhel810",
     "baseline_kernel": "4.18.0-553.el8_10",
     "start_time": "2026-12-24T08:53:56.732744"
+  },
+  "RHEL-271426:post": {
+    "jira_id": "RHEL-271426",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-271426' --log-dir /app/data/logs/kernel-logs/RHEL-271426_post --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_post_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.xlarge' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config post='https://download2.engineering.redhat.com/brewroot/vol/rhel-9/packages/kernel/5.14.0/781.el9/x86_64/kernel-5.14.0-781.el9.x86_64.rpm' --build 'stable' --skip-sos-report --store --inventory 'conf/inventory/ocpvirt-rhel-9.0.yaml'",
+    "baseline_image": "datasource://ceph-jenkins--runtime-int/rhel90-iso-custom",
+    "rhosd_kernel": "datasource://ceph-jenkins--runtime-int/rhel90-iso-custom",
+    "jira_kernel": "5.14.0-774.8857_3184842715.el9.x86_64",
+    "fix_version": "rhel-9.10",
+    "inventory": "conf/inventory/ocpvirt-rhel-9.0.yaml",
+    "platform": "rhel-9",
+    "rhbuild": "9.1",
+    "verification_type": "post",
+    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-271426_post_20261224-193916",
+    "start_time": "2026-12-24T19:39:16.141522",
+    "status": "running"
   }
 }
