@@ -7190,12 +7190,12 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-318186_pre_20261224-122550",
     "start_time": "2026-12-24T12:25:50.136206",
-    "status": "running",
-    "end_time": "2026-12-22T17:34:17.660439",
+    "status": "failed",
+    "end_time": "2026-12-24T13:04:31.994101",
     "return_code": 1,
     "reason": "Command exited with return code 1",
     "terminal_log": "data/terminal_output_RHEL-318186_pre.log",
-    "duration_seconds": 2300
+    "duration_seconds": 2322
   },
   "RHEL-318183:pre": {
     "jira_id": "RHEL-318183",
