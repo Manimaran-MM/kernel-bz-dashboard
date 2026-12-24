@@ -7354,12 +7354,11 @@
     "verification_type": "post",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-294205_post_20261224-142756",
     "start_time": "2026-12-24T14:27:56.098627",
-    "status": "running",
-    "end_time": "2026-12-22T23:05:39.389041",
-    "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "status": "success",
+    "end_time": "2026-12-24T15:56:39.841261",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-294205_post.log",
-    "duration_seconds": 180
+    "duration_seconds": 5324
   },
   "RHEL-309410:post": {
     "jira_id": "RHEL-309410",
