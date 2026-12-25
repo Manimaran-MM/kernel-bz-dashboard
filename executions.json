@@ -7886,5 +7886,20 @@
     "reason": "Command exited with return code 1",
     "terminal_log": "data/terminal_output_RHEL-331243_pre.log",
     "duration_seconds": 2356
+  },
+  "RHEL-331226:pre": {
+    "jira_id": "RHEL-331226",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-331226' --log-dir /app/data/logs/kernel-logs/RHEL-331226_pre --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '7.1' --platform 'rhel-9' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification_rhel8_client.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification_rhel8_client.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --inventory 'conf/inventory/ocpvirt-rhel-9.4.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/3196705230/publish_x86_64/18955291066/artifacts/repo/4.18.0-553.199.1.el8_10.12186_3196704131.x86_64/' --build 'z9' --skip-sos-report --store",
+    "baseline_image": "datasource://rhel810",
+    "rhosd_kernel": "datasource://rhel810",
+    "jira_kernel": "4.18.0-553.199.1.el8_10.12186_3196704131.x86_64",
+    "fix_version": "rhel-8.10.z",
+    "inventory": "conf/inventory/ocpvirt-rhel-9.4.yaml",
+    "platform": "rhel-9",
+    "rhbuild": "7.1",
+    "verification_type": "pre",
+    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-331226_pre_20261225-171859",
+    "start_time": "2026-12-25T17:18:59.867699",
+    "status": "running"
   }
 }
