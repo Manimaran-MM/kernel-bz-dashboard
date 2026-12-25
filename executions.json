@@ -7842,6 +7842,10 @@
     "verification_type": "post",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-317733_post_20261225-134502",
     "start_time": "2026-12-25T13:45:02.073871",
-    "status": "running"
+    "status": "success",
+    "end_time": "2026-12-25T15:11:50.187201",
+    "return_code": 0,
+    "terminal_log": "data/terminal_output_RHEL-317733_post.log",
+    "duration_seconds": 5208
   }
 }
