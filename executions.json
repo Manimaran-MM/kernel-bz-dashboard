@@ -7919,6 +7919,10 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-174763_pre_20261225-183306",
     "start_time": "2026-12-25T18:33:06.140535",
-    "status": "running"
+    "status": "success",
+    "end_time": "2026-12-25T19:38:14.432133",
+    "return_code": 0,
+    "terminal_log": "data/terminal_output_RHEL-174763_pre.log",
+    "duration_seconds": 3908
   }
 }
