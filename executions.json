@@ -7924,5 +7924,20 @@
     "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-174763_pre.log",
     "duration_seconds": 3908
+  },
+  "RHEL-331235:pre": {
+    "jira_id": "RHEL-331235",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-331235' --log-dir /app/data/logs/kernel-logs/RHEL-331235_pre --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.2' --platform 'rhel-10' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --inventory 'conf/inventory/ocpvirt-rhel-10-latest.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/3196712631/publish_x86_64/18955352713/artifacts/repo/6.12.0-264.27.1.3988_3196711773.el10_3.x86_64/' --build 'z0' --skip-sos-report --store",
+    "baseline_image": "datasource://rhel10",
+    "rhosd_kernel": "datasource://rhel10",
+    "jira_kernel": "6.12.0-264.27.1.3988_3196711773.el10_3.x86_64",
+    "fix_version": "rhel-10.3.z",
+    "inventory": "conf/inventory/ocpvirt-rhel-10-latest.yaml",
+    "platform": "rhel-10",
+    "rhbuild": "9.2",
+    "verification_type": "pre",
+    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-331235_pre_20261225-193958",
+    "start_time": "2026-12-25T19:39:58.939922",
+    "status": "running"
   }
 }
