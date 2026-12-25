@@ -7828,5 +7828,20 @@
     "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-309396_post.log",
     "duration_seconds": 5213
+  },
+  "RHEL-317733:post": {
+    "jira_id": "RHEL-317733",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-317733' --log-dir /app/data/logs/kernel-logs/RHEL-317733_post --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.2' --platform 'rhel-10' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_post_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --inventory 'conf/inventory/ocpvirt-rhel-10-latest.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.xlarge' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config post='https://download2.engineering.redhat.com/brewroot/vol/rhel-10/packages/kernel/6.12.0/300.el10/x86_64/kernel-6.12.0-300.el10.x86_64.rpm' --build 'z0' --skip-sos-report --store",
+    "baseline_image": "datasource://rhel10",
+    "rhosd_kernel": "datasource://rhel10",
+    "jira_kernel": "6.12.0-289.4218_3131774268.el10.x86_64",
+    "fix_version": "rhel-10.4",
+    "inventory": "conf/inventory/ocpvirt-rhel-10-latest.yaml",
+    "platform": "rhel-10",
+    "rhbuild": "9.2",
+    "verification_type": "post",
+    "log_dir": "manual/manim/kernel-logs-ocp/RHEL-317733_post_20261225-134502",
+    "start_time": "2026-12-25T13:45:02.073871",
+    "status": "running"
   }
 }
