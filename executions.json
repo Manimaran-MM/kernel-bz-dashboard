@@ -7447,12 +7447,11 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-319771_pre_20261227-205914",
     "start_time": "2026-12-27T20:59:14.079819",
-    "status": "running",
-    "end_time": "2026-12-24T19:37:49.146342",
-    "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "status": "success",
+    "end_time": "2026-12-27T22:24:07.129798",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-319771_pre.log",
-    "duration_seconds": 2695
+    "duration_seconds": 5093
   },
   "RHEL-331249:pre": {
     "jira_id": "RHEL-331249",
