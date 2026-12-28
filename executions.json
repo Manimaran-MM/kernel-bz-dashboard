@@ -7872,12 +7872,11 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-331243_pre_20261228-113459",
     "start_time": "2026-12-28T11:34:59.890441",
-    "status": "running",
-    "end_time": "2026-12-28T05:05:41.403213",
-    "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "status": "success",
+    "end_time": "2026-12-28T12:44:26.885675",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-331243_pre.log",
-    "duration_seconds": 2384
+    "duration_seconds": 4167
   },
   "RHEL-331226:pre": {
     "jira_id": "RHEL-331226",
