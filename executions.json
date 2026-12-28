@@ -7587,12 +7587,11 @@
     "verification_type": "post",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-317734_post_20261228-100648",
     "start_time": "2026-12-28T10:06:48.387910",
-    "status": "running",
-    "end_time": "2026-12-27T23:56:10.982131",
-    "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "status": "success",
+    "end_time": "2026-12-28T11:33:07.296474",
+    "return_code": 0,
     "terminal_log": "data/terminal_output_RHEL-317734_post.log",
-    "duration_seconds": 5402
+    "duration_seconds": 5179
   },
   "RHEL-318026:post": {
     "jira_id": "RHEL-318026",
