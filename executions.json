@@ -7322,12 +7322,12 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-242348_pre_20261229-070204",
     "start_time": "2026-12-29T07:02:04.569258",
-    "status": "running",
-    "end_time": "2026-12-28T10:04:57.917943",
+    "status": "failed",
+    "end_time": "2026-12-29T08:17:12.250444",
     "return_code": 1,
     "reason": "Command exited with return code 1",
     "terminal_log": "data/terminal_output_RHEL-242348_pre.log",
-    "duration_seconds": 4975
+    "duration_seconds": 4508
   },
   "RHEL-331232:pre": {
     "jira_id": "RHEL-331232",
