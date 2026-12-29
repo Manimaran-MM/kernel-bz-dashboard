@@ -309,7 +309,7 @@
     "rhbuild": "5.3",
     "verification_type": "pre",
     "log_dir": "/ceph/ceph-qe-logs/manim/logs/kernel-logs/RHEL-142088_pre",
-    "start_time": "2026-12-28T05:37:49.368955",
+    "start_time": "2026-12-29T05:46:14.443442",
     "status": "excluded",
     "end_time": "2026-06-04T18:29:11.724770",
     "return_code": 1,
@@ -506,7 +506,7 @@
     "rhbuild": "5.3",
     "verification_type": "pre",
     "log_dir": "/ceph/ceph-qe-logs/manim/logs/kernel-logs/RHEL-143869_pre",
-    "start_time": "2026-12-28T05:37:49.368948",
+    "start_time": "2026-12-29T05:46:14.443437",
     "status": "excluded",
     "end_time": "2026-06-04T20:13:16.647027",
     "return_code": 1,
@@ -2547,7 +2547,7 @@
   },
   "RHEL-292763:pre": {
     "jira_id": "RHEL-292763",
-    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-292763' --log-dir /app/data/logs/kernel-logs/RHEL-292763_pre --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.2' --platform 'rhel-10' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --inventory 'conf/inventory/ocpvirt-rhel-10-latest.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2999587936/publish_x86_64/17542530398/artifacts/repo/6.12.0-264.12.1.2841_2999587051.el10_3.x86_64/' --build 'z0' --skip-sos-report --store",
+    "command": "python3 run.py --instances-name 'mani-kernel-jira-RHEL-292763' --log-dir './data/logs/kernel-logs/RHEL-292763_pre' --log-level 'DEBUG' --cloud 'ocpvirt' --rhbuild '9.2' --platform 'rhel-10' --global-conf 'conf/tentacle/cephfs/kernel-validation/kernel_verification.yaml' --suite 'suites/tentacle/cephfs/kernel-validation/kernel_pre_verification.yaml' --osp-cred 'ocpvirt/osp-cred-ocpvirt.yaml' --inventory 'conf/inventory/ocpvirt-rhel-10-latest.yaml' --custom-config ocpvirt_namespace='rdu3_ceph_jenkins' --custom-config ocpvirt_profile='o1.large' --custom-config ocpvirt_secure_boot='false' --custom-config pvc_batch_size='20' --custom-config vm_batch_size='6' --custom-config pre='https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2999587936/publish_x86_64/17542530398/artifacts/repo/6.12.0-264.12.1.2841_2999587051.el10_3.x86_64/' --build 'z0' --skip-sos-report --store",
     "baseline_image": "datasource://rhel10",
     "rhosd_kernel": "datasource://rhel10",
     "jira_kernel": "6.12.0-264.12.1.2841_2999587051.el10_3.x86_64",
@@ -2557,13 +2557,14 @@
     "rhbuild": "9.2",
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-292763_pre_20261228-061922",
-    "start_time": "2026-12-28T06:19:22.473579",
-    "status": "failed",
+    "start_time": "2026-12-29T05:59:02.154463",
+    "status": "skipped",
     "end_time": "2026-12-28T06:46:32.645332",
     "return_code": 1,
-    "reason": "Command exited with return code 1",
+    "reason": "Skipped test: pre CKI yum repo preflight failed \u2014 repodata/primary: HTTP 404 (https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2999587936/publish_x86_64/17542530398/artifacts/repo/6.12.0-264.12.1.2841_2999587051.el10_3.x86_64/repodata/d2cf5ff72dc865520244d4a42c559337c198ba9239a858d28b4a732bce1770d7-primary.xml.gz)",
     "terminal_log": "data/terminal_output_RHEL-292763_pre.log",
-    "duration_seconds": 1630
+    "duration_seconds": 1630,
+    "repo_url": "https://artifacts.internal.cki-project.org/arr-cki-prod-internal-artifacts/internal-artifacts/2999587936/publish_x86_64/17542530398/artifacts/repo/6.12.0-264.12.1.2841_2999587051.el10_3.x86_64/"
   },
   "RHEL-240891:pre": {
     "jira_id": "RHEL-240891",
@@ -2736,7 +2737,7 @@
     "jira_kernel": "5.14.0-741.1.1.7219_2811171106.el9_9.x86_64",
     "fix_version": "rhel-9.9.z",
     "verification_type": "pre",
-    "start_time": "2026-12-28T05:38:24.037912"
+    "start_time": "2026-12-29T05:49:55.923119"
   },
   "RHEL-299995:pre": {
     "jira_id": "RHEL-299995",
@@ -4727,7 +4728,7 @@
     "jira_kernel": "3.10.0-1160.171.1.el7.1247_3125599923.x86_64",
     "fix_version": "rhel-7.9.z",
     "verification_type": "pre",
-    "start_time": "2026-12-28T05:38:24.038261"
+    "start_time": "2026-12-29T05:49:55.923306"
   },
   "RHEL-237480:pre": {
     "jira_id": "RHEL-237480",
@@ -4737,7 +4738,7 @@
     "jira_kernel": "3.10.0-1160.171.1.el7.1247_3125599923.x86_64",
     "fix_version": "rhel-7.9.z",
     "verification_type": "pre",
-    "start_time": "2026-12-28T05:38:24.038600"
+    "start_time": "2026-12-29T05:49:55.923486"
   },
   "RHEL-240711:pre": {
     "jira_id": "RHEL-240711",
@@ -4747,7 +4748,7 @@
     "jira_kernel": "3.10.0-1160.171.1.el7.1247_3125599923.x86_64",
     "fix_version": "rhel-7.9.z",
     "verification_type": "pre",
-    "start_time": "2026-12-28T05:38:24.038908"
+    "start_time": "2026-12-29T05:49:55.923592"
   },
   "RHEL-227181:pre": {
     "jira_id": "RHEL-227181",
@@ -7336,7 +7337,7 @@
     "jira_kernel": "3.10.0-1160.175.1.el7.1409_3196708947.x86_64",
     "fix_version": "rhel-7.9.z",
     "verification_type": "pre",
-    "start_time": "2026-12-28T05:38:24.039208"
+    "start_time": "2026-12-29T05:49:55.923756"
   },
   "RHEL-294205:post": {
     "jira_id": "RHEL-294205",
@@ -7540,7 +7541,7 @@
     "verification_type": "pre",
     "baseline_datasource": "datasource://rhel810",
     "baseline_kernel": "4.18.0-553.el8_10",
-    "start_time": "2026-12-28T05:38:24.039521"
+    "start_time": "2026-12-29T05:49:55.923921"
   },
   "RHEL-174775:pre": {
     "jira_id": "RHEL-174775",
@@ -7553,7 +7554,7 @@
     "verification_type": "pre",
     "baseline_datasource": "datasource://rhel810",
     "baseline_kernel": "4.18.0-553.el8_10",
-    "start_time": "2026-12-28T05:38:24.039833"
+    "start_time": "2026-12-29T05:49:55.924072"
   },
   "RHEL-271426:post": {
     "jira_id": "RHEL-271426",
