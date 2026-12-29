@@ -7150,12 +7150,12 @@
     "verification_type": "pre",
     "log_dir": "manual/manim/kernel-logs-ocp/RHEL-319241_pre_20261229-062305",
     "start_time": "2026-12-29T06:23:05.206181",
-    "status": "running",
-    "end_time": "2026-12-28T08:40:57.496855",
+    "status": "failed",
+    "end_time": "2026-12-29T07:01:00.509721",
     "return_code": 1,
     "reason": "Command exited with return code 1",
     "terminal_log": "data/terminal_output_RHEL-319241_pre.log",
-    "duration_seconds": 2283
+    "duration_seconds": 2275
   },
   "RHEL-319239:pre": {
     "jira_id": "RHEL-319239",
